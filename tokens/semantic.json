@@ -1,0 +1,1135 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "color": {
+    "background": {
+      "page": {
+        "$type": "color",
+        "$value": "{color.neutral.50}"
+      }
+    },
+    "surface": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.neutral.0}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.neutral.100}"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.neutral.75}"
+      }
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.neutral.200}"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.neutral.300}"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.neutral.150}"
+      },
+      "translucent": {
+        "$type": "color",
+        "$value": "{color.alpha.dark-10}"
+      }
+    },
+    "text": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.neutral.900}",
+        "$description": "14:1 sobre bg"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.neutral.600}",
+        "$description": "5.7:1 sobre bg"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.neutral.400}"
+      }
+    },
+    "icon": {
+      "muted": {
+        "$type": "color",
+        "$value": "{color.neutral.500}",
+        "$description": "≥3:1, solo iconos/UI"
+      }
+    },
+    "brand": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.plum.600}"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.378823,
+            0.161961,
+            0.252549
+          ],
+          "alpha": 1,
+          "hex": "#612940"
+        },
+        "$extensions": {
+          "app.gendy": {
+            "css": "color-mix(in srgb, {color.plum.600} 70%, #000000)"
+          }
+        }
+      }
+    },
+    "accent": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.plum.600}"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{color.neutral.0}",
+        "$description": "Se recalcula por contraste al cambiar el acento"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.432941,
+            0.185098,
+            0.288627
+          ],
+          "alpha": 1,
+          "hex": "#6e2f4a"
+        },
+        "$extensions": {
+          "app.gendy": {
+            "css": "color-mix(in srgb, {color.accent.default} 80%, #000000)"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.807294,
+            0.677177,
+            0.731529
+          ],
+          "alpha": 1,
+          "hex": "#ceadbb"
+        },
+        "$extensions": {
+          "app.gendy": {
+            "css": "color-mix(in srgb, {color.accent.default} 42%, #ffffff)"
+          }
+        }
+      },
+      "soft": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.954118,
+            0.923137,
+            0.936078
+          ],
+          "alpha": 1,
+          "hex": "#f3ebef"
+        },
+        "$extensions": {
+          "app.gendy": {
+            "css": "color-mix(in srgb, {color.accent.default} 10%, #ffffff)"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.977059,
+            0.961569,
+            0.968039
+          ],
+          "alpha": 1,
+          "hex": "#f9f5f7"
+        },
+        "$extensions": {
+          "app.gendy": {
+            "css": "color-mix(in srgb, {color.accent.default} 5%, #ffffff)"
+          }
+        }
+      }
+    },
+    "status": {
+      "warning": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.amber.50}"
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.amber.200}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.amber.700}"
+        }
+      },
+      "success": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.green.50}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.green.700}"
+        }
+      },
+      "danger": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.red.50}"
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.red.200}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.red.700}"
+        }
+      },
+      "info": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.blue.50}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.blue.700}"
+        }
+      },
+      "neutral": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.neutral.100}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.neutral.700}"
+        }
+      },
+      "accent": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.accent.soft}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.accent.default}"
+        }
+      }
+    },
+    "chart": {
+      "attended": {
+        "$type": "color",
+        "$value": "{color.green.700}"
+      },
+      "no-show": {
+        "$type": "color",
+        "$value": "{color.amber.500}"
+      },
+      "cancelled": {
+        "$type": "color",
+        "$value": "{color.red.700}"
+      },
+      "upcoming": {
+        "$type": "color",
+        "$value": "{color.blue.700}"
+      },
+      "bar": {
+        "$type": "color",
+        "$value": "{color.accent.default}"
+      },
+      "track": {
+        "$type": "color",
+        "$value": "{color.neutral.100}"
+      }
+    },
+    "inverse": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.neutral.900}"
+      },
+      "fg": {
+        "$type": "color",
+        "$value": "{color.neutral.0}"
+      },
+      "fg-success": {
+        "$type": "color",
+        "$value": "{color.green.200}"
+      },
+      "fg-info": {
+        "$type": "color",
+        "$value": "{color.blue.200}"
+      },
+      "fg-danger": {
+        "$type": "color",
+        "$value": "{color.red.300}"
+      },
+      "fg-accent": {
+        "$type": "color",
+        "$value": "{color.plum.200}"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{color.alpha.light-10}"
+      }
+    },
+    "overlay": {
+      "scrim": {
+        "$type": "color",
+        "$value": "{color.alpha.dark-45}"
+      }
+    }
+  },
+  "shadow": {
+    "focus": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "color": "{color.background.page}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 0,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 3,
+            "unit": "px"
+          }
+        },
+        {
+          "color": "{color.accent.default}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 0,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 5,
+            "unit": "px"
+          }
+        }
+      ],
+      "$extensions": {
+        "app.gendy": {
+          "css": "0 0 0 3px {color.background.page}, 0 0 0 5px {color.accent.default}"
+        }
+      }
+    },
+    "sm": {
+      "$type": "shadow",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.168627,
+            0.145098,
+            0.133333
+          ],
+          "alpha": 0.06,
+          "hex": "#2b2522"
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 2,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "md": {
+      "$type": "shadow",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.168627,
+            0.145098,
+            0.133333
+          ],
+          "alpha": 0.08,
+          "hex": "#2b2522"
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 4,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 12,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "lg": {
+      "$type": "shadow",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.168627,
+            0.145098,
+            0.133333
+          ],
+          "alpha": 0.12,
+          "hex": "#2b2522"
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 12,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 32,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "bar": {
+      "$type": "shadow",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.168627,
+            0.145098,
+            0.133333
+          ],
+          "alpha": 0.06,
+          "hex": "#2b2522"
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": -4,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 12,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "display": {
+        "$type": "fontFamily",
+        "$value": [
+          "Outfit Variable",
+          "Outfit",
+          "system-ui",
+          "sans-serif"
+        ]
+      },
+      "body": {
+        "$type": "fontFamily",
+        "$value": [
+          "Plus Jakarta Sans Variable",
+          "Plus Jakarta Sans",
+          "system-ui",
+          "sans-serif"
+        ]
+      }
+    },
+    "weight": {
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700
+      }
+    },
+    "size": {
+      "display": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2,
+          "unit": "rem"
+        }
+      },
+      "title-lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.5,
+          "unit": "rem"
+        }
+      },
+      "title": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.25,
+          "unit": "rem"
+        }
+      },
+      "subtitle": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.0625,
+          "unit": "rem"
+        }
+      },
+      "body": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1,
+          "unit": "rem"
+        }
+      },
+      "body-sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0.875,
+          "unit": "rem"
+        }
+      },
+      "label": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0.8125,
+          "unit": "rem"
+        }
+      },
+      "caption": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0.75,
+          "unit": "rem"
+        },
+        "$description": "12 px: días de la semana, etiquetas de navegación, insignias chicas"
+      },
+      "lead": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.125,
+          "unit": "rem"
+        },
+        "$description": "18 px: números y títulos destacados dentro de un componente"
+      }
+    }
+  },
+  "line-height": {
+    "display": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2.5,
+        "unit": "rem"
+      }
+    },
+    "title-lg": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "rem"
+      }
+    },
+    "title": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.75,
+        "unit": "rem"
+      }
+    },
+    "subtitle": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      }
+    },
+    "body": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      }
+    },
+    "body-sm": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.25,
+        "unit": "rem"
+      }
+    },
+    "label": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1,
+        "unit": "rem"
+      }
+    },
+    "caption": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1,
+        "unit": "rem"
+      }
+    },
+    "lead": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      }
+    },
+    "hint": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.125,
+        "unit": "rem"
+      }
+    }
+  },
+  "space": {
+    "1": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.25,
+        "unit": "rem"
+      },
+      "$description": "4"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.5,
+        "unit": "rem"
+      },
+      "$description": "8"
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.75,
+        "unit": "rem"
+      },
+      "$description": "12"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1,
+        "unit": "rem"
+      },
+      "$description": "16"
+    },
+    "5": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.25,
+        "unit": "rem"
+      },
+      "$description": "20"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      },
+      "$description": "24"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "rem"
+      },
+      "$description": "32"
+    },
+    "10": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2.5,
+        "unit": "rem"
+      },
+      "$description": "40"
+    },
+    "12": {
+      "$type": "dimension",
+      "$value": {
+        "value": 3,
+        "unit": "rem"
+      },
+      "$description": "48"
+    },
+    "16": {
+      "$type": "dimension",
+      "$value": {
+        "value": 4,
+        "unit": "rem"
+      },
+      "$description": "64"
+    }
+  },
+  "border": {
+    "width": {
+      "default": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1,
+          "unit": "px"
+        }
+      },
+      "strong": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2,
+          "unit": "px"
+        }
+      }
+    }
+  },
+  "size": {
+    "touch-target": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2.75,
+        "unit": "rem"
+      },
+      "$description": "44 px mínimo"
+    },
+    "control": {
+      "$type": "dimension",
+      "$value": {
+        "value": 3,
+        "unit": "rem"
+      },
+      "$description": "48 px"
+    }
+  },
+  "layout": {
+    "content-max": {
+      "$type": "dimension",
+      "$value": {
+        "value": 70,
+        "unit": "rem"
+      },
+      "$description": "1120 px"
+    },
+    "reading-max": {
+      "$type": "dimension",
+      "$value": {
+        "value": 40,
+        "unit": "rem"
+      },
+      "$description": "Columna cómoda de lectura (formularios, reserva en celular/tableta)"
+    },
+    "action-max": {
+      "$type": "dimension",
+      "$value": {
+        "value": 20,
+        "unit": "rem"
+      },
+      "$description": "Ancho de la acción principal cuando no ocupa todo el ancho (tableta/PC)"
+    },
+    "list-pane": {
+      "$type": "dimension",
+      "$value": {
+        "value": 20,
+        "unit": "rem"
+      },
+      "$description": "Lista en vistas lista-detalle (PC)"
+    }
+  },
+  "radius": {
+    "sm": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.5,
+        "unit": "rem"
+      },
+      "$description": "Campos"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.75,
+        "unit": "rem"
+      },
+      "$description": "Botones"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1,
+        "unit": "rem"
+      },
+      "$description": "Tarjetas"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      },
+      "$description": "Hojas"
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": {
+        "value": 999,
+        "unit": "px"
+      }
+    }
+  },
+  "duration": {
+    "fast": {
+      "$type": "duration",
+      "$value": {
+        "value": 150,
+        "unit": "ms"
+      },
+      "$extensions": {
+        "app.gendy": {
+          "reducedMotion": {
+            "value": 0,
+            "unit": "ms"
+          }
+        }
+      }
+    },
+    "base": {
+      "$type": "duration",
+      "$value": {
+        "value": 250,
+        "unit": "ms"
+      },
+      "$extensions": {
+        "app.gendy": {
+          "reducedMotion": {
+            "value": 0,
+            "unit": "ms"
+          }
+        }
+      }
+    }
+  },
+  "easing": {
+    "out": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.2,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "z": {
+    "sticky": {
+      "$type": "number",
+      "$value": 10
+    },
+    "overlay": {
+      "$type": "number",
+      "$value": 100
+    },
+    "toast": {
+      "$type": "number",
+      "$value": 200
+    }
+  },
+  "letter-spacing": {
+    "tight": {
+      "$type": "number",
+      "$value": -0.01,
+      "$description": "Títulos de marca (display, title-lg). En em: se multiplica por el tamaño de letra",
+      "$extensions": {
+        "app.gendy": {
+          "cssUnit": "em"
+        }
+      }
+    },
+    "wide": {
+      "$type": "number",
+      "$value": 0.02,
+      "$description": "Etiquetas (label). En em: se multiplica por el tamaño de letra",
+      "$extensions": {
+        "app.gendy": {
+          "cssUnit": "em"
+        }
+      }
+    }
+  },
+  "breakpoint": {
+    "$type": "dimension",
+    "$description": "Solo se generan para TypeScript: las media queries de CSS no aceptan variables",
+    "medium": {
+      "$value": {
+        "value": 600,
+        "unit": "px"
+      },
+      "$description": "Tableta: desde 600 px"
+    },
+    "expanded": {
+      "$value": {
+        "value": 1024,
+        "unit": "px"
+      },
+      "$description": "PC: desde 1024 px"
+    }
+  },
+  "typography": {
+    "$type": "typography",
+    "$description": "Estilos de texto: equivalen a las clases .mb-text-* de base.css",
+    "display": {
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": "{font.size.display}",
+        "fontWeight": "{font.weight.semibold}",
+        "letterSpacing": {
+          "value": -0.32,
+          "unit": "px"
+        },
+        "lineHeight": 1.25
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-display",
+          "lineHeightToken": "{line-height.display}",
+          "letterSpacingToken": "{letter-spacing.tight}"
+        }
+      }
+    },
+    "title-lg": {
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": "{font.size.title-lg}",
+        "fontWeight": "{font.weight.semibold}",
+        "letterSpacing": {
+          "value": -0.24,
+          "unit": "px"
+        },
+        "lineHeight": 1.3333
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-title-lg",
+          "lineHeightToken": "{line-height.title-lg}",
+          "letterSpacingToken": "{letter-spacing.tight}"
+        }
+      }
+    },
+    "title": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.title}",
+        "fontWeight": "{font.weight.bold}",
+        "letterSpacing": {
+          "value": 0.0,
+          "unit": "px"
+        },
+        "lineHeight": 1.4
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-title",
+          "lineHeightToken": "{line-height.title}"
+        }
+      }
+    },
+    "subtitle": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.subtitle}",
+        "fontWeight": "{font.weight.semibold}",
+        "letterSpacing": {
+          "value": 0.0,
+          "unit": "px"
+        },
+        "lineHeight": 1.4118
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-subtitle",
+          "lineHeightToken": "{line-height.subtitle}"
+        }
+      }
+    },
+    "lead": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.lead}",
+        "fontWeight": "{font.weight.bold}",
+        "letterSpacing": {
+          "value": 0.0,
+          "unit": "px"
+        },
+        "lineHeight": 1.3333
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-lead",
+          "lineHeightToken": "{line-height.lead}"
+        }
+      }
+    },
+    "body": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.body}",
+        "fontWeight": "{font.weight.regular}",
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-body",
+          "lineHeightToken": "{line-height.body}"
+        }
+      }
+    },
+    "body-sm": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.body-sm}",
+        "fontWeight": "{font.weight.regular}",
+        "letterSpacing": {
+          "value": 0.0,
+          "unit": "px"
+        },
+        "lineHeight": 1.4286
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-body-sm",
+          "lineHeightToken": "{line-height.body-sm}"
+        }
+      }
+    },
+    "label": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.label}",
+        "fontWeight": "{font.weight.semibold}",
+        "letterSpacing": {
+          "value": 0.26,
+          "unit": "px"
+        },
+        "lineHeight": 1.2308
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-label",
+          "lineHeightToken": "{line-height.label}",
+          "letterSpacingToken": "{letter-spacing.wide}"
+        }
+      }
+    },
+    "hint": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.label}",
+        "fontWeight": "{font.weight.regular}",
+        "letterSpacing": {
+          "value": 0.0,
+          "unit": "px"
+        },
+        "lineHeight": 1.3846
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-hint",
+          "lineHeightToken": "{line-height.hint}"
+        }
+      }
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.caption}",
+        "fontWeight": "{font.weight.regular}",
+        "letterSpacing": {
+          "value": 0.0,
+          "unit": "px"
+        },
+        "lineHeight": 1.3333
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-caption",
+          "lineHeightToken": "{line-height.caption}"
+        }
+      }
+    }
+  }
+}

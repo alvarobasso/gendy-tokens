@@ -1,0 +1,21 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Tema de acento \"Lavanda\" (ACCENT_OPTIONS de la app). Solo cambia color.accent.default; el texto encima (color.accent.on) y los tonos derivados se calculan en el build y, en la app, en tiempo real (AccentThemeService).",
+  "color": {
+    "accent": {
+      "default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.419608,
+            0.309804,
+            0.627451
+          ],
+          "alpha": 1,
+          "hex": "#6b4fa0"
+        }
+      }
+    }
+  }
+}

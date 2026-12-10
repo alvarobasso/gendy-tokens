@@ -1,0 +1,85 @@
+{
+  "$comment": "gendy-tokens v1.0.0 · generado por scripts/build.mjs desde tokens/*.json. No editar a mano.",
+  "themes": [
+    {
+      "name": "azul",
+      "description": "Tema de acento \"Azul\" (ACCENT_OPTIONS de la app). Solo cambia color.accent.default; el texto encima (color.accent.on) y los tonos derivados se calculan en el build y, en la app, en tiempo real (AccentThemeService).",
+      "default": "#3d4e8c",
+      "on": "#ffffff",
+      "strong": "#313e70",
+      "border": "#aeb5cf",
+      "soft": "#ecedf4",
+      "subtle": "#f5f6f9"
+    },
+    {
+      "name": "carbon",
+      "description": "Tema de acento \"Carbón\" (ACCENT_OPTIONS de la app). Solo cambia color.accent.default; el texto encima (color.accent.on) y los tonos derivados se calculan en el build y, en la app, en tiempo real (AccentThemeService).",
+      "default": "#2b2522",
+      "on": "#ffffff",
+      "strong": "#221e1b",
+      "border": "#a6a3a2",
+      "soft": "#eae9e9",
+      "subtle": "#f4f4f4"
+    },
+    {
+      "name": "ciruela",
+      "description": "Tema de acento \"Ciruela\" (ACCENT_OPTIONS de la app). Solo cambia color.accent.default; el texto encima (color.accent.on) y los tonos derivados se calculan en el build y, en la app, en tiempo real (AccentThemeService).",
+      "default": "#8a3b5c",
+      "on": "#ffffff",
+      "strong": "#6e2f4a",
+      "border": "#ceadbb",
+      "soft": "#f3ebef",
+      "subtle": "#f9f5f7"
+    },
+    {
+      "name": "frambuesa",
+      "description": "Tema de acento \"Frambuesa\" (ACCENT_OPTIONS de la app). Solo cambia color.accent.default; el texto encima (color.accent.on) y los tonos derivados se calculan en el build y, en la app, en tiempo real (AccentThemeService).",
+      "default": "#a8325e",
+      "on": "#ffffff",
+      "strong": "#86284b",
+      "border": "#daa9bb",
+      "soft": "#f6ebef",
+      "subtle": "#fbf5f7"
+    },
+    {
+      "name": "lavanda",
+      "description": "Tema de acento \"Lavanda\" (ACCENT_OPTIONS de la app). Solo cambia color.accent.default; el texto encima (color.accent.on) y los tonos derivados se calculan en el build y, en la app, en tiempo real (AccentThemeService).",
+      "default": "#6b4fa0",
+      "on": "#ffffff",
+      "strong": "#563f80",
+      "border": "#c1b5d7",
+      "soft": "#f0edf6",
+      "subtle": "#f8f6fa"
+    },
+    {
+      "name": "terracota",
+      "description": "Tema de acento \"Terracota\" (ACCENT_OPTIONS de la app). Solo cambia color.accent.default; el texto encima (color.accent.on) y los tonos derivados se calculan en el build y, en la app, en tiempo real (AccentThemeService).",
+      "default": "#9a4a1f",
+      "on": "#ffffff",
+      "strong": "#7b3b19",
+      "border": "#d5b3a1",
+      "soft": "#f5ede9",
+      "subtle": "#faf6f4"
+    },
+    {
+      "name": "turquesa",
+      "description": "Tema de acento \"Turquesa\" (ACCENT_OPTIONS de la app). Solo cambia color.accent.default; el texto encima (color.accent.on) y los tonos derivados se calculan en el build y, en la app, en tiempo real (AccentThemeService).",
+      "default": "#1f6f6b",
+      "on": "#ffffff",
+      "strong": "#195956",
+      "border": "#a1c3c1",
+      "soft": "#e9f1f0",
+      "subtle": "#f4f8f8"
+    },
+    {
+      "name": "verde",
+      "description": "Tema de acento \"Verde\" (ACCENT_OPTIONS de la app). Solo cambia color.accent.default; el texto encima (color.accent.on) y los tonos derivados se calculan en el build y, en la app, en tiempo real (AccentThemeService).",
+      "default": "#2f6b3a",
+      "on": "#ffffff",
+      "strong": "#26562e",
+      "border": "#a8c1ac",
+      "soft": "#eaf0eb",
+      "subtle": "#f5f8f5"
+    }
+  ]
+}

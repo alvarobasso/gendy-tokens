@@ -1,0 +1,279 @@
+/* gendy-tokens v1.0.0 · generado por scripts/build.mjs desde tokens/*.json. No editar a mano. */
+
+:root {
+  /* ───────── Primitivos (solo como fuente de alias) ───────── */
+  --mb-color-neutral-0: #ffffff;
+  --mb-color-neutral-50: #faf7f4;
+  --mb-color-neutral-75: #f7f4f1;
+  --mb-color-neutral-100: #f2efec;
+  --mb-color-neutral-150: #efe9e3;
+  --mb-color-neutral-200: #e6dfd8;
+  --mb-color-neutral-300: #d9cfc6;
+  --mb-color-neutral-400: #a89c92;
+  --mb-color-neutral-500: #857970;
+  --mb-color-neutral-600: #6b605a;
+  --mb-color-neutral-700: #5e544d;
+  --mb-color-neutral-900: #2b2522;
+  --mb-color-alpha-light-10: rgb(255 255 255 / 0.1);
+  --mb-color-alpha-dark-10: rgb(43 37 34 / 0.1);
+  --mb-color-alpha-dark-45: rgb(43 37 34 / 0.45);
+  --mb-color-plum-200: #f2c6d8;
+  --mb-color-plum-600: #8a3b5c;
+  --mb-color-amber-50: #fff6e5;
+  --mb-color-amber-200: #f3ddb0;
+  --mb-color-amber-500: #c27a00;
+  --mb-color-amber-700: #8a5a00;
+  --mb-color-green-50: #eaf6ee;
+  --mb-color-green-200: #9fd8b2;
+  --mb-color-green-700: #1f6b3a;
+  --mb-color-red-50: #fdecec;
+  --mb-color-red-200: #f3c9c9;
+  --mb-color-red-300: #f2a9a9;
+  --mb-color-red-700: #a12b2b;
+  --mb-color-blue-50: #eaf1fb;
+  --mb-color-blue-200: #a9c4f0;
+  --mb-color-blue-700: #1f4f99;
+
+  /* ───────── Semánticos ───────── */
+  --mb-color-background-page: var(--mb-color-neutral-50);
+  --mb-color-surface-default: var(--mb-color-neutral-0);
+  --mb-color-surface-muted: var(--mb-color-neutral-100);
+  --mb-color-surface-disabled: var(--mb-color-neutral-75);
+  --mb-color-border-default: var(--mb-color-neutral-200);
+  --mb-color-border-strong: var(--mb-color-neutral-300);
+  --mb-color-border-disabled: var(--mb-color-neutral-150);
+  --mb-color-border-translucent: var(--mb-color-alpha-dark-10);
+  --mb-color-text-default: var(--mb-color-neutral-900); /* 14:1 sobre bg */
+  --mb-color-text-muted: var(--mb-color-neutral-600); /* 5.7:1 sobre bg */
+  --mb-color-text-disabled: var(--mb-color-neutral-400);
+  --mb-color-icon-muted: var(--mb-color-neutral-500); /* ≥3:1, solo iconos/UI */
+  --mb-color-brand-default: var(--mb-color-plum-600);
+  --mb-color-brand-strong: color-mix(in srgb, var(--mb-color-plum-600) 70%, #000000);
+  --mb-color-accent-default: var(--mb-color-plum-600);
+  --mb-color-accent-on: var(--mb-color-neutral-0); /* Se recalcula por contraste al cambiar el acento */
+  --mb-color-accent-strong: color-mix(in srgb, var(--mb-color-accent-default) 80%, #000000);
+  --mb-color-accent-border: color-mix(in srgb, var(--mb-color-accent-default) 42%, #ffffff);
+  --mb-color-accent-soft: color-mix(in srgb, var(--mb-color-accent-default) 10%, #ffffff);
+  --mb-color-accent-subtle: color-mix(in srgb, var(--mb-color-accent-default) 5%, #ffffff);
+  --mb-color-status-warning-bg: var(--mb-color-amber-50);
+  --mb-color-status-warning-border: var(--mb-color-amber-200);
+  --mb-color-status-warning-fg: var(--mb-color-amber-700);
+  --mb-color-status-success-bg: var(--mb-color-green-50);
+  --mb-color-status-success-fg: var(--mb-color-green-700);
+  --mb-color-status-danger-bg: var(--mb-color-red-50);
+  --mb-color-status-danger-border: var(--mb-color-red-200);
+  --mb-color-status-danger-fg: var(--mb-color-red-700);
+  --mb-color-status-info-bg: var(--mb-color-blue-50);
+  --mb-color-status-info-fg: var(--mb-color-blue-700);
+  --mb-color-status-neutral-bg: var(--mb-color-neutral-100);
+  --mb-color-status-neutral-fg: var(--mb-color-neutral-700);
+  --mb-color-status-accent-bg: var(--mb-color-accent-soft);
+  --mb-color-status-accent-fg: var(--mb-color-accent-default);
+  --mb-color-chart-attended: var(--mb-color-green-700);
+  --mb-color-chart-no-show: var(--mb-color-amber-500);
+  --mb-color-chart-cancelled: var(--mb-color-red-700);
+  --mb-color-chart-upcoming: var(--mb-color-blue-700);
+  --mb-color-chart-bar: var(--mb-color-accent-default);
+  --mb-color-chart-track: var(--mb-color-neutral-100);
+  --mb-color-inverse-bg: var(--mb-color-neutral-900);
+  --mb-color-inverse-fg: var(--mb-color-neutral-0);
+  --mb-color-inverse-fg-success: var(--mb-color-green-200);
+  --mb-color-inverse-fg-info: var(--mb-color-blue-200);
+  --mb-color-inverse-fg-danger: var(--mb-color-red-300);
+  --mb-color-inverse-fg-accent: var(--mb-color-plum-200);
+  --mb-color-inverse-hover: var(--mb-color-alpha-light-10);
+  --mb-color-overlay-scrim: var(--mb-color-alpha-dark-45);
+  --mb-shadow-focus: 0 0 0 3px var(--mb-color-background-page), 0 0 0 5px var(--mb-color-accent-default);
+  --mb-shadow-sm: 0 1px 2px 0 rgb(43 37 34 / 0.06);
+  --mb-shadow-md: 0 4px 12px 0 rgb(43 37 34 / 0.08);
+  --mb-shadow-lg: 0 12px 32px 0 rgb(43 37 34 / 0.12);
+  --mb-shadow-bar: 0 -4px 12px 0 rgb(43 37 34 / 0.06);
+  --mb-font-family-display: 'Outfit Variable', Outfit, system-ui, sans-serif;
+  --mb-font-family-body: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --mb-font-weight-regular: 400;
+  --mb-font-weight-medium: 500;
+  --mb-font-weight-semibold: 600;
+  --mb-font-weight-bold: 700;
+  --mb-font-size-display: 2rem;
+  --mb-font-size-title-lg: 1.5rem;
+  --mb-font-size-title: 1.25rem;
+  --mb-font-size-subtitle: 1.0625rem;
+  --mb-font-size-body: 1rem;
+  --mb-font-size-body-sm: 0.875rem;
+  --mb-font-size-label: 0.8125rem;
+  --mb-font-size-caption: 0.75rem; /* 12 px: días de la semana, etiquetas de navegación, insignias chicas */
+  --mb-font-size-lead: 1.125rem; /* 18 px: números y títulos destacados dentro de un componente */
+  --mb-line-height-display: 2.5rem;
+  --mb-line-height-title-lg: 2rem;
+  --mb-line-height-title: 1.75rem;
+  --mb-line-height-subtitle: 1.5rem;
+  --mb-line-height-body: 1.5rem;
+  --mb-line-height-body-sm: 1.25rem;
+  --mb-line-height-label: 1rem;
+  --mb-line-height-caption: 1rem;
+  --mb-line-height-lead: 1.5rem;
+  --mb-line-height-hint: 1.125rem;
+  --mb-space-1: 0.25rem; /* 4 */
+  --mb-space-2: 0.5rem; /* 8 */
+  --mb-space-3: 0.75rem; /* 12 */
+  --mb-space-4: 1rem; /* 16 */
+  --mb-space-5: 1.25rem; /* 20 */
+  --mb-space-6: 1.5rem; /* 24 */
+  --mb-space-8: 2rem; /* 32 */
+  --mb-space-10: 2.5rem; /* 40 */
+  --mb-space-12: 3rem; /* 48 */
+  --mb-space-16: 4rem; /* 64 */
+  --mb-border-width-default: 1px;
+  --mb-border-width-strong: 2px;
+  --mb-size-touch-target: 2.75rem; /* 44 px mínimo */
+  --mb-size-control: 3rem; /* 48 px */
+  --mb-layout-content-max: 70rem; /* 1120 px */
+  --mb-layout-reading-max: 40rem; /* Columna cómoda de lectura (formularios, reserva en celular/tableta) */
+  --mb-layout-action-max: 20rem; /* Ancho de la acción principal cuando no ocupa todo el ancho (tableta/PC) */
+  --mb-layout-list-pane: 20rem; /* Lista en vistas lista-detalle (PC) */
+  --mb-radius-sm: 0.5rem; /* Campos */
+  --mb-radius-md: 0.75rem; /* Botones */
+  --mb-radius-lg: 1rem; /* Tarjetas */
+  --mb-radius-xl: 1.5rem; /* Hojas */
+  --mb-radius-full: 999px;
+  --mb-duration-fast: 150ms;
+  --mb-duration-base: 250ms;
+  --mb-easing-out: cubic-bezier(0.2, 0, 0, 1);
+  --mb-z-sticky: 10;
+  --mb-z-overlay: 100;
+  --mb-z-toast: 200;
+  --mb-letter-spacing-tight: -0.01em; /* Títulos de marca (display, title-lg). En em: se multiplica por el tamaño de letra */
+  --mb-letter-spacing-wide: 0.02em; /* Etiquetas (label). En em: se multiplica por el tamaño de letra */
+
+  /* ───────── Componente ───────── */
+  --mb-sheet-width-default: 26rem; /* Hojas y diálogos cortos */
+  --mb-sheet-width-lg: 34rem; /* Hojas con formulario */
+  --mb-progress-steps-height: 0.25rem;
+  --mb-field-width-narrow: 10rem; /* Campos cortos: horas, montos */
+  --mb-icon-tile-size-sm: 2.5rem; /* Ícono dentro de un recuadro (tarjetas de opción) */
+  --mb-icon-tile-size-lg: 3.5rem; /* Ícono destacado (confirmaciones, "¡Listo!") */
+  --mb-app-nav-rail-width: 5.5rem;
+  --mb-app-nav-sidebar-width: 16rem;
+  --mb-app-nav-bar-height: 4rem; /* Alto de la cápsula de la barra inferior (celular) */
+  --mb-app-nav-bar-gap: max(var(--mb-space-3), calc(env(safe-area-inset-bottom, 0px) - var(--mb-space-3))); /* En CSS depende del área segura del iPhone; en Figma vale space-3 (12 px) */
+
+  /* ───────── Alias en desuso: nombres anteriores a la taxonomía D7. Se quitan en v2.0.0 ───────── */
+  --mb-neutral-0: var(--mb-color-neutral-0); /* Usa --mb-color-neutral-0 */
+  --mb-neutral-50: var(--mb-color-neutral-50); /* Usa --mb-color-neutral-50 */
+  --mb-neutral-75: var(--mb-color-neutral-75); /* Usa --mb-color-neutral-75 */
+  --mb-neutral-100: var(--mb-color-neutral-100); /* Usa --mb-color-neutral-100 */
+  --mb-neutral-150: var(--mb-color-neutral-150); /* Usa --mb-color-neutral-150 */
+  --mb-neutral-200: var(--mb-color-neutral-200); /* Usa --mb-color-neutral-200 */
+  --mb-neutral-300: var(--mb-color-neutral-300); /* Usa --mb-color-neutral-300 */
+  --mb-neutral-400: var(--mb-color-neutral-400); /* Usa --mb-color-neutral-400 */
+  --mb-neutral-500: var(--mb-color-neutral-500); /* Usa --mb-color-neutral-500 */
+  --mb-neutral-600: var(--mb-color-neutral-600); /* Usa --mb-color-neutral-600 */
+  --mb-neutral-700: var(--mb-color-neutral-700); /* Usa --mb-color-neutral-700 */
+  --mb-neutral-900: var(--mb-color-neutral-900); /* Usa --mb-color-neutral-900 */
+  --mb-neutral-0-a10: var(--mb-color-alpha-light-10); /* Usa --mb-color-alpha-light-10 */
+  --mb-neutral-900-a10: var(--mb-color-alpha-dark-10); /* Usa --mb-color-alpha-dark-10 */
+  --mb-neutral-900-a45: var(--mb-color-alpha-dark-45); /* Usa --mb-color-alpha-dark-45 */
+  --mb-plum-200: var(--mb-color-plum-200); /* Usa --mb-color-plum-200 */
+  --mb-plum-600: var(--mb-color-plum-600); /* Usa --mb-color-plum-600 */
+  --mb-amber-50: var(--mb-color-amber-50); /* Usa --mb-color-amber-50 */
+  --mb-amber-200: var(--mb-color-amber-200); /* Usa --mb-color-amber-200 */
+  --mb-amber-700: var(--mb-color-amber-700); /* Usa --mb-color-amber-700 */
+  --mb-amber-500: var(--mb-color-amber-500); /* Usa --mb-color-amber-500 */
+  --mb-green-50: var(--mb-color-green-50); /* Usa --mb-color-green-50 */
+  --mb-green-200: var(--mb-color-green-200); /* Usa --mb-color-green-200 */
+  --mb-green-700: var(--mb-color-green-700); /* Usa --mb-color-green-700 */
+  --mb-red-50: var(--mb-color-red-50); /* Usa --mb-color-red-50 */
+  --mb-red-200: var(--mb-color-red-200); /* Usa --mb-color-red-200 */
+  --mb-red-300: var(--mb-color-red-300); /* Usa --mb-color-red-300 */
+  --mb-red-700: var(--mb-color-red-700); /* Usa --mb-color-red-700 */
+  --mb-blue-50: var(--mb-color-blue-50); /* Usa --mb-color-blue-50 */
+  --mb-blue-200: var(--mb-color-blue-200); /* Usa --mb-color-blue-200 */
+  --mb-blue-700: var(--mb-color-blue-700); /* Usa --mb-color-blue-700 */
+  --mb-color-bg: var(--mb-color-background-page); /* Usa --mb-color-background-page */
+  --mb-color-surface: var(--mb-color-surface-default); /* Usa --mb-color-surface-default */
+  --mb-color-border: var(--mb-color-border-default); /* Usa --mb-color-border-default */
+  --mb-color-text: var(--mb-color-text-default); /* Usa --mb-color-text-default */
+  --mb-brand: var(--mb-color-brand-default); /* Usa --mb-color-brand-default */
+  --mb-brand-strong: var(--mb-color-brand-strong); /* Usa --mb-color-brand-strong */
+  --mb-accent: var(--mb-color-accent-default); /* Usa --mb-color-accent-default */
+  --mb-on-accent: var(--mb-color-accent-on); /* Usa --mb-color-accent-on */
+  --mb-accent-strong: var(--mb-color-accent-strong); /* Usa --mb-color-accent-strong */
+  --mb-accent-border: var(--mb-color-accent-border); /* Usa --mb-color-accent-border */
+  --mb-accent-soft: var(--mb-color-accent-soft); /* Usa --mb-color-accent-soft */
+  --mb-accent-subtle: var(--mb-color-accent-subtle); /* Usa --mb-color-accent-subtle */
+  --mb-tone-warning: var(--mb-color-status-warning-bg); /* Usa --mb-color-status-warning-bg */
+  --mb-tone-warning-border: var(--mb-color-status-warning-border); /* Usa --mb-color-status-warning-border */
+  --mb-on-warning: var(--mb-color-status-warning-fg); /* Usa --mb-color-status-warning-fg */
+  --mb-tone-success: var(--mb-color-status-success-bg); /* Usa --mb-color-status-success-bg */
+  --mb-on-success: var(--mb-color-status-success-fg); /* Usa --mb-color-status-success-fg */
+  --mb-tone-danger: var(--mb-color-status-danger-bg); /* Usa --mb-color-status-danger-bg */
+  --mb-tone-danger-border: var(--mb-color-status-danger-border); /* Usa --mb-color-status-danger-border */
+  --mb-on-danger: var(--mb-color-status-danger-fg); /* Usa --mb-color-status-danger-fg */
+  --mb-tone-info: var(--mb-color-status-info-bg); /* Usa --mb-color-status-info-bg */
+  --mb-on-info: var(--mb-color-status-info-fg); /* Usa --mb-color-status-info-fg */
+  --mb-tone-neutral: var(--mb-color-status-neutral-bg); /* Usa --mb-color-status-neutral-bg */
+  --mb-on-neutral: var(--mb-color-status-neutral-fg); /* Usa --mb-color-status-neutral-fg */
+  --mb-tone-accent: var(--mb-color-status-accent-bg); /* Usa --mb-color-status-accent-bg */
+  --mb-on-accent-tone: var(--mb-color-status-accent-fg); /* Usa --mb-color-status-accent-fg */
+  --mb-chart-attended: var(--mb-color-chart-attended); /* Usa --mb-color-chart-attended */
+  --mb-chart-no-show: var(--mb-color-chart-no-show); /* Usa --mb-color-chart-no-show */
+  --mb-chart-cancelled: var(--mb-color-chart-cancelled); /* Usa --mb-color-chart-cancelled */
+  --mb-chart-upcoming: var(--mb-color-chart-upcoming); /* Usa --mb-color-chart-upcoming */
+  --mb-chart-bar: var(--mb-color-chart-bar); /* Usa --mb-color-chart-bar */
+  --mb-chart-track: var(--mb-color-chart-track); /* Usa --mb-color-chart-track */
+  --mb-color-inverse: var(--mb-color-inverse-bg); /* Usa --mb-color-inverse-bg */
+  --mb-on-inverse: var(--mb-color-inverse-fg); /* Usa --mb-color-inverse-fg */
+  --mb-on-inverse-success: var(--mb-color-inverse-fg-success); /* Usa --mb-color-inverse-fg-success */
+  --mb-on-inverse-info: var(--mb-color-inverse-fg-info); /* Usa --mb-color-inverse-fg-info */
+  --mb-on-inverse-danger: var(--mb-color-inverse-fg-danger); /* Usa --mb-color-inverse-fg-danger */
+  --mb-on-inverse-accent: var(--mb-color-inverse-fg-accent); /* Usa --mb-color-inverse-fg-accent */
+  --mb-inverse-hover: var(--mb-color-inverse-hover); /* Usa --mb-color-inverse-hover */
+  --mb-color-edge-subtle: var(--mb-color-border-translucent); /* Usa --mb-color-border-translucent */
+  --mb-color-scrim: var(--mb-color-overlay-scrim); /* Usa --mb-color-overlay-scrim */
+  --mb-focus-ring: var(--mb-shadow-focus); /* Usa --mb-shadow-focus */
+  --mb-font-display: var(--mb-font-family-display); /* Usa --mb-font-family-display */
+  --mb-font-sans: var(--mb-font-family-body); /* Usa --mb-font-family-body */
+  --mb-text-display: var(--mb-font-size-display); /* Usa --mb-font-size-display */
+  --mb-leading-display: var(--mb-line-height-display); /* Usa --mb-line-height-display */
+  --mb-text-title-lg: var(--mb-font-size-title-lg); /* Usa --mb-font-size-title-lg */
+  --mb-leading-title-lg: var(--mb-line-height-title-lg); /* Usa --mb-line-height-title-lg */
+  --mb-text-title: var(--mb-font-size-title); /* Usa --mb-font-size-title */
+  --mb-leading-title: var(--mb-line-height-title); /* Usa --mb-line-height-title */
+  --mb-text-subtitle: var(--mb-font-size-subtitle); /* Usa --mb-font-size-subtitle */
+  --mb-leading-subtitle: var(--mb-line-height-subtitle); /* Usa --mb-line-height-subtitle */
+  --mb-text-body: var(--mb-font-size-body); /* Usa --mb-font-size-body */
+  --mb-leading-body: var(--mb-line-height-body); /* Usa --mb-line-height-body */
+  --mb-text-body-sm: var(--mb-font-size-body-sm); /* Usa --mb-font-size-body-sm */
+  --mb-leading-body-sm: var(--mb-line-height-body-sm); /* Usa --mb-line-height-body-sm */
+  --mb-text-label: var(--mb-font-size-label); /* Usa --mb-font-size-label */
+  --mb-leading-label: var(--mb-line-height-label); /* Usa --mb-line-height-label */
+  --mb-text-caption: var(--mb-font-size-caption); /* Usa --mb-font-size-caption */
+  --mb-leading-caption: var(--mb-line-height-caption); /* Usa --mb-line-height-caption */
+  --mb-text-lead: var(--mb-font-size-lead); /* Usa --mb-font-size-lead */
+  --mb-leading-lead: var(--mb-line-height-lead); /* Usa --mb-line-height-lead */
+  --mb-leading-hint: var(--mb-line-height-hint); /* Usa --mb-line-height-hint */
+  --mb-border-width: var(--mb-border-width-default); /* Usa --mb-border-width-default */
+  --mb-touch-target: var(--mb-size-touch-target); /* Usa --mb-size-touch-target */
+  --mb-control-height: var(--mb-size-control); /* Usa --mb-size-control */
+  --mb-content-max: var(--mb-layout-content-max); /* Usa --mb-layout-content-max */
+  --mb-sheet-width: var(--mb-sheet-width-default); /* Usa --mb-sheet-width-default */
+  --mb-reading-max: var(--mb-layout-reading-max); /* Usa --mb-layout-reading-max */
+  --mb-progress-height: var(--mb-progress-steps-height); /* Usa --mb-progress-steps-height */
+  --mb-action-max: var(--mb-layout-action-max); /* Usa --mb-layout-action-max */
+  --mb-list-pane-width: var(--mb-layout-list-pane); /* Usa --mb-layout-list-pane */
+  --mb-field-narrow: var(--mb-field-width-narrow); /* Usa --mb-field-width-narrow */
+  --mb-icon-tile-sm: var(--mb-icon-tile-size-sm); /* Usa --mb-icon-tile-size-sm */
+  --mb-icon-tile-lg: var(--mb-icon-tile-size-lg); /* Usa --mb-icon-tile-size-lg */
+  --mb-nav-rail-width: var(--mb-app-nav-rail-width); /* Usa --mb-app-nav-rail-width */
+  --mb-nav-sidebar-width: var(--mb-app-nav-sidebar-width); /* Usa --mb-app-nav-sidebar-width */
+  --mb-nav-bar-height: var(--mb-app-nav-bar-height); /* Usa --mb-app-nav-bar-height */
+  --mb-nav-bar-gap: var(--mb-app-nav-bar-gap); /* Usa --mb-app-nav-bar-gap */
+  --mb-ease-out: var(--mb-easing-out); /* Usa --mb-easing-out */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --mb-duration-fast: 0ms;
+    --mb-duration-base: 0ms;
+  }
+}
