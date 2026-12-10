@@ -8,7 +8,7 @@
           "value": 26,
           "unit": "rem"
         },
-        "$description": "Hojas y diálogos cortos"
+        "$description": "Bottom sheets and short dialogs"
       },
       "lg": {
         "$type": "dimension",
@@ -16,7 +16,7 @@
           "value": 34,
           "unit": "rem"
         },
-        "$description": "Hojas con formulario"
+        "$description": "Bottom sheets with a form"
       }
     }
   },
@@ -36,7 +36,7 @@
         "value": 10,
         "unit": "rem"
       },
-      "$description": "Campos cortos: horas, montos"
+      "$description": "Short fields: times, amounts"
     }
   },
   "icon-tile": {
@@ -47,7 +47,7 @@
           "value": 2.5,
           "unit": "rem"
         },
-        "$description": "Ícono dentro de un recuadro (tarjetas de opción)"
+        "$description": "Icon inside a tile (option cards)"
       },
       "lg": {
         "$type": "dimension",
@@ -55,7 +55,7 @@
           "value": 3.5,
           "unit": "rem"
         },
-        "$description": "Ícono destacado (confirmaciones, \"¡Listo!\")"
+        "$description": "Featured icon (confirmations, \"Done!\")"
       }
     }
   },
@@ -80,7 +80,7 @@
         "value": 4,
         "unit": "rem"
       },
-      "$description": "Alto de la cápsula de la barra inferior (celular)"
+      "$description": "Height of the bottom bar capsule (mobile)"
     },
     "bar-gap": {
       "$type": "dimension",
@@ -88,7 +88,7 @@
         "value": 0.75,
         "unit": "rem"
       },
-      "$description": "En CSS depende del área segura del iPhone; en Figma vale space-3 (12 px)",
+      "$description": "In CSS it depends on the iPhone safe area; in Figma it is space-3 (12 px)",
       "$extensions": {
         "app.gendy": {
           "css": "max({space.3}, calc(env(safe-area-inset-bottom, 0px) - {space.3}))"

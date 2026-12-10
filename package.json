@@ -1,7 +1,7 @@
 {
   "name": "gendy-tokens",
-  "version": "1.0.0",
-  "description": "Design tokens de Gendy en formato W3C DTCG 2025.10: fuente única para la app (CSS), TypeScript y Figma.",
+  "version": "1.1.0",
+  "description": "Gendy design tokens in the W3C DTCG 2025.10 format: single source for the app (CSS), JavaScript and Figma.",
   "private": true,
   "type": "module",
   "engines": {
@@ -14,14 +14,19 @@
   ],
   "exports": {
     "./tokens.css": "./dist/css/tokens.css",
-    "./breakpoints": "./dist/ts/breakpoints.ts",
+    "./breakpoints": {
+      "types": "./dist/js/breakpoints.d.ts",
+      "default": "./dist/js/breakpoints.js"
+    },
+    "./breakpoints.ts": "./dist/ts/breakpoints.ts",
     "./figma.json": "./dist/figma/tokens.json",
     "./themes/accent.json": "./dist/themes/accent.json"
   },
   "scripts": {
     "build": "node scripts/build.mjs",
     "parity": "node scripts/parity.mjs ../gendy/src/styles/tokens.css",
-    "check": "npm run build && npm run parity"
+    "check": "npm run build && npm run parity",
+    "build:fix": "node scripts/build.mjs --fix"
   },
   "devDependencies": {
     "playwright": "^1.63.0",

@@ -1,19 +1,35 @@
 # Changelog
 
-Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); versiones con [semver](https://semver.org/lang/es/).
+Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
+
+## [1.1.0] · 2026-12-10
+
+No visual change: exact parity with the app, as in 1.0.0.
+
+### Added
+- `dist/js/breakpoints.js` and `breakpoints.d.ts`, exported as `gendy-tokens/breakpoints`. Angular does not compile `.ts` files from `node_modules`.
+- `npm run build:fix`.
+
+### Changed
+- **Computed colors have a single source.** For `color-mix()` tokens (`color.brand.strong` and `color.accent.strong|border|soft|subtle`), the build computes the color from the expression and fails if the stored `$value` does not match. `color.accent.border` had a rounding difference in its components (same hex, `#ceadbb`) and was fixed.
+- `shadow.focus` is generated from its `$value`; its duplicated CSS expression was removed.
+- Docs, token descriptions, script comments and generated file headers are now in English.
+
+### Deprecated
+- `dist/ts/breakpoints.ts` (now `gendy-tokens/breakpoints.ts`). Use `gendy-tokens/breakpoints`.
 
 ## [1.0.0] · 2026-12-10
 
-Primera versión: los tokens de la app (`gendy/src/styles/tokens.css`, commit `e918bc5`) pasan a formato DTCG 2025.10 con la taxonomía de nombres D7.
+First version: the app's tokens (`gendy/src/styles/tokens.css`, commit `e918bc5`) in DTCG 2025.10 format with the D7 naming taxonomy.
 
-### Agregado
-- 148 tokens transcritos con su valor exacto: 31 primitivos, 107 semánticos y 10 de componente. La paridad contra la app es exacta en los modos normal, movimiento reducido y acento Teal.
-- 10 tokens `typography` (los estilos de texto, equivalentes a las clases `.mb-text-*`).
-- `letter-spacing.tight` (−0.01em) y `letter-spacing.wide` (0.02em), que hoy están escritos a mano en `base.css`.
-- `breakpoint.medium` (600 px) y `breakpoint.expanded` (1024 px), solo para TypeScript.
-- 8 temas de acento (`themes/accent/`) con sus tonos calculados en `dist/themes/accent.json`.
-- Salidas: `tokens.css`, `breakpoints.ts`, JSON para Figma (3 colecciones, 10 estilos de texto y 5 sombras).
-- `scripts/parity.mjs`: chequeo de paridad contra la app.
+### Added
+- 148 tokens transcribed with their exact values: 31 primitive, 107 semantic and 10 component. Exact parity with the app in default, reduced-motion and Teal-accent modes.
+- 10 `typography` tokens (text styles, matching the `.mb-text-*` classes).
+- `letter-spacing.tight` (−0.01em) and `letter-spacing.wide` (0.02em), hard-coded today in the app's `base.css`.
+- `breakpoint.medium` (600 px) and `breakpoint.expanded` (1024 px).
+- 8 accent themes (`themes/accent/`) with their computed tones in `dist/themes/accent.json`.
+- Outputs: `tokens.css`, `breakpoints.ts`, Figma JSON (3 collections, 10 text styles, 5 shadows).
+- `scripts/parity.mjs`: parity check against the app.
 
-### En desuso
-- Los 111 nombres anteriores a la taxonomía (por ejemplo `--mb-tone-warning` → `--mb-color-status-warning-bg`) siguen en el CSS como alias marcados `$deprecated`. Se quitan en 2.0.0.
+### Deprecated
+- The 111 names from before the taxonomy (for example `--mb-tone-warning` → `--mb-color-status-warning-bg`) remain in the CSS as `$deprecated` aliases. They are removed in 2.0.0.

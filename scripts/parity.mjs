@@ -1,22 +1,22 @@
-// Chequeo de paridad: el CSS generado resuelve exactamente igual que el tokens.css de la app.
-// Uso: node scripts/parity.mjs <ruta al src/styles/tokens.css de la app>
+// Parity check: the generated CSS resolves exactly like the app's own tokens.css.
+// Usage: node scripts/parity.mjs <path to the app's src/styles/tokens.css>
 //
-// Para cada variable de la app compara, en Chromium, el valor que resuelve el navegador:
-//   app (nombre viejo)  =  generado (nombre viejo, alias en desuso)  =  generado (nombre nuevo)
-// en 3 modos: normal, movimiento reducido y acento Teal (#1F6F6B) aplicado como en tiempo real.
-// Sale con código 1 si algo no coincide.
+// For every custom property in the app it compares, in Chromium, the value the browser resolves:
+//   app (old name)  =  generated (old name, deprecated alias)  =  generated (new name)
+// in 3 modes: default, reduced motion, and the Teal accent (#1F6F6B) applied the way the app does at runtime.
+// Exits with code 1 if anything differs.
 import { chromium } from 'playwright';
 import { readFile } from 'node:fs/promises';
 
 const appCssPath = process.argv[2];
-if (!appCssPath) { console.error('Uso: node scripts/parity.mjs <ruta a src/styles/tokens.css de la app>'); process.exit(2); }
+if (!appCssPath) { console.error('Usage: node scripts/parity.mjs <path to the app\'s src/styles/tokens.css>'); process.exit(2); }
 const appCss = await readFile(appCssPath, 'utf8');
 const genCss = await readFile('dist/css/tokens.css', 'utf8');
 
-// Tipo de cada nombre CSS (nuevo y viejo), leído de los tokens.
+// $type of every CSS name (new and old), read from the tokens.
 const EXT = 'app.gendy';
-const typeOf = new Map(); // nombre CSS → $type
-const newOf = new Map();  // nombre viejo → nombre nuevo
+const typeOf = new Map(); // CSS name → $type
+const newOf = new Map();  // old name → new name
 const byPath = new Map();
 function walk(node, path, inherited) {
   const type = node.$type ?? inherited;
@@ -47,7 +47,7 @@ async function resolveAll(page, names) {
       const prop = name.startsWith('--mb-letter-spacing') ? 'letter-spacing' : probeProp[type] ?? 'width';
       probe.style.setProperty(prop, `var(${name})`);
       const raw = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-      out[name] = raw === '' ? '∅ (no existe)' : getComputedStyle(probe).getPropertyValue(prop);
+      out[name] = raw === '' ? '∅ (missing)' : getComputedStyle(probe).getPropertyValue(prop);
       probe.style.removeProperty(prop);
     }
     probe.remove();
@@ -57,9 +57,9 @@ async function resolveAll(page, names) {
 
 const TEAL = '#1F6F6B';
 const modes = {
-  normal: { app: {}, gen: {} },
-  'movimiento reducido': { reducedMotion: 'reduce', app: {}, gen: {} },
-  'acento Teal': { app: { '--mb-accent': TEAL, '--mb-on-accent': '#FFFFFF' }, gen: { '--mb-color-accent-default': TEAL, '--mb-color-accent-on': '#FFFFFF' } },
+  default: { app: {}, gen: {} },
+  'reduced motion': { reducedMotion: 'reduce', app: {}, gen: {} },
+  'Teal accent': { app: { '--mb-accent': TEAL, '--mb-on-accent': '#FFFFFF' }, gen: { '--mb-color-accent-default': TEAL, '--mb-color-accent-on': '#FFFFFF' } },
 };
 
 const browser = await chromium.launch();
@@ -81,7 +81,7 @@ for (const [mode, cfg] of Modes()) {
     for (const genName of new Set([name, newOf.get(name) ?? name])) {
       checks++;
       const got = results.gen[genName];
-      if (got !== expected) { problems++; console.log(`✗ [${mode}] ${genName}${genName !== name ? ` (antes ${name})` : ''}: app ${expected} · generado ${got}`); }
+      if (got !== expected) { problems++; console.log(`✗ [${mode}] ${genName}${genName !== name ? ` (was ${name})` : ''}: app ${expected} · generated ${got}`); }
     }
   }
 }
@@ -89,7 +89,7 @@ function* Modes() { yield* Object.entries(modes); }
 await browser.close();
 
 const missing = appNames.filter((n) => !typeOfName(n));
-if (missing.length) { problems += missing.length; console.log(`✗ Sin token en el repo: ${missing.join(', ')}`); }
-console.log(`${appNames.length} variables de la app · ${checks} comparaciones en ${Object.keys(modes).length} modos`);
-console.log(problems === 0 ? '✓ Paridad exacta: el CSS generado resuelve igual que la app' : `✗ ${problems} diferencias`);
+if (missing.length) { problems += missing.length; console.log(`✗ No token in this repo for: ${missing.join(', ')}`); }
+console.log(`${appNames.length} app custom properties · ${checks} comparisons in ${Object.keys(modes).length} modes`);
+console.log(problems === 0 ? '✓ Exact parity: the generated CSS resolves exactly like the app' : `✗ ${problems} differences`);
 process.exit(problems === 0 ? 0 : 1);

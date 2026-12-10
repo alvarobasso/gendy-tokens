@@ -43,12 +43,12 @@
       "default": {
         "$type": "color",
         "$value": "{color.neutral.900}",
-        "$description": "14:1 sobre bg"
+        "$description": "14:1 on the page background"
       },
       "muted": {
         "$type": "color",
         "$value": "{color.neutral.600}",
-        "$description": "5.7:1 sobre bg"
+        "$description": "5.7:1 on the page background"
       },
       "disabled": {
         "$type": "color",
@@ -59,7 +59,7 @@
       "muted": {
         "$type": "color",
         "$value": "{color.neutral.500}",
-        "$description": "≥3:1, solo iconos/UI"
+        "$description": "≥3:1, icons and UI only"
       }
     },
     "brand": {
@@ -94,7 +94,7 @@
       "on": {
         "$type": "color",
         "$value": "{color.neutral.0}",
-        "$description": "Se recalcula por contraste al cambiar el acento"
+        "$description": "Recomputed by contrast when the accent changes"
       },
       "strong": {
         "$type": "color",
@@ -120,7 +120,7 @@
           "colorSpace": "srgb",
           "components": [
             0.807294,
-            0.677177,
+            0.677176,
             0.731529
           ],
           "alpha": 1,
@@ -344,12 +344,7 @@
             "unit": "px"
           }
         }
-      ],
-      "$extensions": {
-        "app.gendy": {
-          "css": "0 0 0 3px {color.background.page}, 0 0 0 5px {color.accent.default}"
-        }
-      }
+      ]
     },
     "sm": {
       "$type": "shadow",
@@ -571,7 +566,7 @@
           "value": 0.75,
           "unit": "rem"
         },
-        "$description": "12 px: días de la semana, etiquetas de navegación, insignias chicas"
+        "$description": "12 px: weekdays, navigation labels, small badges"
       },
       "lead": {
         "$type": "dimension",
@@ -579,7 +574,7 @@
           "value": 1.125,
           "unit": "rem"
         },
-        "$description": "18 px: números y títulos destacados dentro de un componente"
+        "$description": "18 px: highlighted numbers and titles inside a component"
       }
     }
   },
@@ -662,7 +657,7 @@
         "value": 0.25,
         "unit": "rem"
       },
-      "$description": "4"
+      "$description": "4 px"
     },
     "2": {
       "$type": "dimension",
@@ -670,7 +665,7 @@
         "value": 0.5,
         "unit": "rem"
       },
-      "$description": "8"
+      "$description": "8 px"
     },
     "3": {
       "$type": "dimension",
@@ -678,7 +673,7 @@
         "value": 0.75,
         "unit": "rem"
       },
-      "$description": "12"
+      "$description": "12 px"
     },
     "4": {
       "$type": "dimension",
@@ -686,7 +681,7 @@
         "value": 1,
         "unit": "rem"
       },
-      "$description": "16"
+      "$description": "16 px"
     },
     "5": {
       "$type": "dimension",
@@ -694,7 +689,7 @@
         "value": 1.25,
         "unit": "rem"
       },
-      "$description": "20"
+      "$description": "20 px"
     },
     "6": {
       "$type": "dimension",
@@ -702,7 +697,7 @@
         "value": 1.5,
         "unit": "rem"
       },
-      "$description": "24"
+      "$description": "24 px"
     },
     "8": {
       "$type": "dimension",
@@ -710,7 +705,7 @@
         "value": 2,
         "unit": "rem"
       },
-      "$description": "32"
+      "$description": "32 px"
     },
     "10": {
       "$type": "dimension",
@@ -718,7 +713,7 @@
         "value": 2.5,
         "unit": "rem"
       },
-      "$description": "40"
+      "$description": "40 px"
     },
     "12": {
       "$type": "dimension",
@@ -726,7 +721,7 @@
         "value": 3,
         "unit": "rem"
       },
-      "$description": "48"
+      "$description": "48 px"
     },
     "16": {
       "$type": "dimension",
@@ -734,7 +729,7 @@
         "value": 4,
         "unit": "rem"
       },
-      "$description": "64"
+      "$description": "64 px"
     }
   },
   "border": {
@@ -762,7 +757,7 @@
         "value": 2.75,
         "unit": "rem"
       },
-      "$description": "44 px mínimo"
+      "$description": "44 px minimum"
     },
     "control": {
       "$type": "dimension",
@@ -788,7 +783,7 @@
         "value": 40,
         "unit": "rem"
       },
-      "$description": "Columna cómoda de lectura (formularios, reserva en celular/tableta)"
+      "$description": "Comfortable reading column (forms, booking on mobile and tablet)"
     },
     "action-max": {
       "$type": "dimension",
@@ -796,7 +791,7 @@
         "value": 20,
         "unit": "rem"
       },
-      "$description": "Ancho de la acción principal cuando no ocupa todo el ancho (tableta/PC)"
+      "$description": "Width of the primary action when it is not full width (tablet and desktop)"
     },
     "list-pane": {
       "$type": "dimension",
@@ -804,7 +799,7 @@
         "value": 20,
         "unit": "rem"
       },
-      "$description": "Lista en vistas lista-detalle (PC)"
+      "$description": "List pane in list-detail views (desktop)"
     }
   },
   "radius": {
@@ -814,7 +809,7 @@
         "value": 0.5,
         "unit": "rem"
       },
-      "$description": "Campos"
+      "$description": "Fields"
     },
     "md": {
       "$type": "dimension",
@@ -822,7 +817,7 @@
         "value": 0.75,
         "unit": "rem"
       },
-      "$description": "Botones"
+      "$description": "Buttons"
     },
     "lg": {
       "$type": "dimension",
@@ -830,7 +825,7 @@
         "value": 1,
         "unit": "rem"
       },
-      "$description": "Tarjetas"
+      "$description": "Cards"
     },
     "xl": {
       "$type": "dimension",
@@ -838,7 +833,7 @@
         "value": 1.5,
         "unit": "rem"
       },
-      "$description": "Hojas"
+      "$description": "Bottom sheets"
     },
     "full": {
       "$type": "dimension",
@@ -885,9 +880,9 @@
       "$type": "cubicBezier",
       "$value": [
         0.2,
-        0.0,
-        0.0,
-        1.0
+        0,
+        0,
+        1
       ]
     }
   },
@@ -909,7 +904,7 @@
     "tight": {
       "$type": "number",
       "$value": -0.01,
-      "$description": "Títulos de marca (display, title-lg). En em: se multiplica por el tamaño de letra",
+      "$description": "Brand headings (display, title-lg). In em: multiplied by the font size",
       "$extensions": {
         "app.gendy": {
           "cssUnit": "em"
@@ -919,7 +914,7 @@
     "wide": {
       "$type": "number",
       "$value": 0.02,
-      "$description": "Etiquetas (label). En em: se multiplica por el tamaño de letra",
+      "$description": "Labels (label). In em: multiplied by the font size",
       "$extensions": {
         "app.gendy": {
           "cssUnit": "em"
@@ -929,25 +924,25 @@
   },
   "breakpoint": {
     "$type": "dimension",
-    "$description": "Solo se generan para TypeScript: las media queries de CSS no aceptan variables",
+    "$description": "Generated for JavaScript/TypeScript only: CSS media queries do not accept variables",
     "medium": {
       "$value": {
         "value": 600,
         "unit": "px"
       },
-      "$description": "Tableta: desde 600 px"
+      "$description": "Tablet: from 600 px"
     },
     "expanded": {
       "$value": {
         "value": 1024,
         "unit": "px"
       },
-      "$description": "PC: desde 1024 px"
+      "$description": "Desktop: from 1024 px"
     }
   },
   "typography": {
     "$type": "typography",
-    "$description": "Estilos de texto: equivalen a las clases .mb-text-* de base.css",
+    "$description": "Text styles: match the .mb-text-* classes in the app's base.css",
     "display": {
       "$value": {
         "fontFamily": "{font.family.display}",
@@ -992,7 +987,7 @@
         "fontSize": "{font.size.title}",
         "fontWeight": "{font.weight.bold}",
         "letterSpacing": {
-          "value": 0.0,
+          "value": 0,
           "unit": "px"
         },
         "lineHeight": 1.4
@@ -1010,7 +1005,7 @@
         "fontSize": "{font.size.subtitle}",
         "fontWeight": "{font.weight.semibold}",
         "letterSpacing": {
-          "value": 0.0,
+          "value": 0,
           "unit": "px"
         },
         "lineHeight": 1.4118
@@ -1028,7 +1023,7 @@
         "fontSize": "{font.size.lead}",
         "fontWeight": "{font.weight.bold}",
         "letterSpacing": {
-          "value": 0.0,
+          "value": 0,
           "unit": "px"
         },
         "lineHeight": 1.3333
@@ -1064,7 +1059,7 @@
         "fontSize": "{font.size.body-sm}",
         "fontWeight": "{font.weight.regular}",
         "letterSpacing": {
-          "value": 0.0,
+          "value": 0,
           "unit": "px"
         },
         "lineHeight": 1.4286
@@ -1101,7 +1096,7 @@
         "fontSize": "{font.size.label}",
         "fontWeight": "{font.weight.regular}",
         "letterSpacing": {
-          "value": 0.0,
+          "value": 0,
           "unit": "px"
         },
         "lineHeight": 1.3846
@@ -1119,7 +1114,7 @@
         "fontSize": "{font.size.caption}",
         "fontWeight": "{font.weight.regular}",
         "letterSpacing": {
-          "value": 0.0,
+          "value": 0,
           "unit": "px"
         },
         "lineHeight": 1.3333

@@ -1,83 +1,94 @@
 # gendy-tokens
 
-Design tokens de **Gendy** (agenda y reservas para negocios de belleza) en el formato estándar del W3C: **Design Tokens Community Group, versión estable 2025.10**.
+Design tokens for **Gendy**, a booking and scheduling app for beauty businesses, written in the W3C standard format: **Design Tokens Community Group (DTCG), stable version 2025.10**.
 
-Es la fuente única del sistema visual: de aquí salen las variables CSS de la app (Angular), los breakpoints de TypeScript y las variables y estilos de Figma.
+This repo is the single source of the visual system. The app's CSS custom properties, its breakpoints, and the Figma variables and styles are all generated from it.
 
 ```
-tokens/*.json  (DTCG 2025.10, se edita a mano)
+tokens/*.json  (DTCG 2025.10, edited by hand)
    │  npm run build  (Style Dictionary 5)
-   ├─ dist/css/tokens.css        variables CSS de la app
-   ├─ dist/ts/breakpoints.ts     breakpoints para TypeScript
-   ├─ dist/figma/tokens.json     variables, estilos de texto y sombras para el plugin de Figma
-   └─ dist/themes/accent.json    los 8 acentos por negocio, con sus tonos calculados
+   ├─ dist/css/tokens.css          CSS custom properties for the app
+   ├─ dist/js/breakpoints.js       breakpoints for JavaScript (+ .d.ts types)
+   ├─ dist/figma/tokens.json       variables, text styles and shadows for the Figma plugin
+   └─ dist/themes/accent.json      the 8 per-business accents with their computed tones
 ```
 
-## Niveles
+## Tiers
 
-| Nivel | Archivo | Qué es | Quién lo usa |
+| Tier | File | What it holds | Used by |
 |---|---|---|---|
-| **Primitivos** | `tokens/primitive.json` | Paleta cruda: `color.neutral.50`, `color.plum.600`, transparencias | Solo los semánticos, como fuente de alias |
-| **Semánticos** | `tokens/semantic.json` | Para qué sirve: `color.text.muted`, `color.status.warning.bg`, `space.4`, `typography.body` | Componentes, pantallas y Figma |
-| **Componente** | `tokens/component.json` | Medidas propias de un componente: `app-nav.bar-height`, `sheet.width.lg` | Ese componente |
-| Alias en desuso | `tokens/legacy.json` | Los nombres anteriores, marcados `$deprecated` | Solo CSS, mientras dura la migración. Se quitan en v2.0.0 |
+| **Primitive** | `tokens/primitive.json` | Raw palette: `color.neutral.50`, `color.plum.600`, alpha colors | Semantic tokens only, as alias sources |
+| **Semantic** | `tokens/semantic.json` | What a value is for: `color.text.muted`, `color.status.warning.bg`, `space.4`, `typography.body` | Components, screens and Figma |
+| **Component** | `tokens/component.json` | Sizes owned by one component: `app-nav.bar-height`, `sheet.width.lg` | That component |
+| Deprecated | `tokens/legacy.json` | Names from before the current naming, marked `$deprecated` | CSS only, during the migration. Removed in v2.0.0 |
 
-Más los **temas** en `themes/accent/`: cada negocio elige uno de 8 acentos, y solo cambia `color.accent.default`. El texto encima y los tonos derivados (`strong`, `border`, `soft`, `subtle`) se calculan.
+Semantic tokens are aliases: `color.background.page` holds `{color.neutral.50}`, and the actual color lives once, in `primitive.json`.
 
-## Nombres
+**Themes** live in `themes/accent/`: each business picks one of 8 accents, and only `color.accent.default` changes. The text color on top and the derived tones (`strong`, `border`, `soft`, `subtle`) are computed.
 
-**Regla:** de lo general a lo particular, en el orden categoría · rol · variante · estado.
+## Naming
 
-| Lugar | Forma | Ejemplo |
+**Rule:** from general to specific, in the order category · role · variant · state.
+
+| Where | Shape | Example |
 |---|---|---|
-| JSON (DTCG) | grupos anidados | `color` → `status` → `warning` → `bg` |
-| CSS | `--mb-` + ruta con guiones | `--mb-color-status-warning-bg` |
-| Figma | ruta con `/` | `color/status/warning/bg` |
+| JSON (DTCG) | nested groups | `color` → `status` → `warning` → `bg` |
+| CSS | `--mb-` + path with hyphens | `--mb-color-status-warning-bg` |
+| Figma | path with `/` | `color/status/warning/bg` |
 
-**Convenciones:**
-- `default` se escribe siempre.
-- `bg`, `fg` y `border` solo van dentro de un rol con fondo y texto propios (`status`, `inverse`).
-- `on` es "texto encima de".
-- Las escalas son numéricas (`space.1…16`), de talla (`radius.sm…xl`) o por rol (`font.size.body`).
+**Conventions:**
+- `default` is always written out.
+- `bg`, `fg` and `border` only appear inside a role that has its own background and text (`status`, `inverse`).
+- `on` means "text on top of".
+- Scales are numeric (`space.1…16`), t-shirt sizes (`radius.sm…xl`) or by role (`font.size.body`).
 
-El prefijo `--mb-` viene del nombre original del proyecto (*my-book*) y se mantuvo a propósito.
+The `--mb-` prefix comes from the project's original name (*my-book*) and was kept on purpose.
 
-## Lo que el formato no expresa y cómo se resolvió
+## Beyond the standard
 
-El estándar define la forma de un token, no funciones de CSS. Lo que la app necesita y el formato no tiene va en `$extensions["app.gendy"]`:
+DTCG describes token values; it has no CSS functions. What the app needs and the format cannot express lives in `$extensions["app.gendy"]`. Tools that do not know this namespace (Figma importers, Tokens Studio) ignore it and read the plain `$value`.
 
-| Clave | Para qué |
+| Key | Purpose |
 |---|---|
-| `css` | Expresión CSS que la app necesita en vivo: `color-mix()` con el acento del negocio, `env()` del área segura del iPhone, la sombra de foco con alias. El `$value` guarda el resultado calculado, que es lo que usa Figma |
-| `reducedMotion` | Valor con `prefers-reduced-motion: reduce` (las duraciones pasan a 0) |
-| `cssUnit` | Unidad CSS de un `number` (el espaciado entre letras es en `em`, que el estándar no admite como dimensión) |
-| `cssName` | Nombre CSS de un alias en desuso |
-| `cssClass`, `lineHeightToken`, `letterSpacingToken` | Relación de cada `typography` con su clase `.mb-text-*` y sus tokens sueltos |
+| `css` | A CSS expression the app needs live: `color-mix()` with the business accent, `env()` for the iPhone safe area |
+| `reducedMotion` | Value under `prefers-reduced-motion: reduce` (durations drop to 0) |
+| `cssUnit` | CSS unit for a `number` token. Letter spacing is in `em`, which a DTCG dimension does not allow |
+| `cssName` | CSS name of a deprecated alias |
+| `cssClass`, `lineHeightToken`, `letterSpacingToken` | Link each `typography` token to its `.mb-text-*` class and to its standalone tokens |
 
-**Interlineado:** en `typography` el estándar lo pide como multiplicador (`1.25`). La app usa rem (`2.5rem`) y así se conserva en CSS, porque en CSS no son equivalentes: un multiplicador se hereda como proporción y un rem como medida fija. Figma usa los px del token `line-height.*`.
+**Computed colors have one source.** For a `color-mix()` token, the expression is the source. The build computes the color from it and fails if the stored `$value` does not match; `npm run build:fix` rewrites it.
 
-## Comandos
+## Commands
 
 ```bash
 npm install
-npm run build     # genera dist/
-npm run parity    # compara contra ../gendy/src/styles/tokens.css
-npm run check     # build + paridad
+npm run build       # generate dist/ (and check computed colors)
+npm run build:fix   # rewrite out-of-sync computed colors, then build
+npm run parity      # compare with ../gendy/src/styles/tokens.css
+npm run check       # build + parity
 ```
 
-**Paridad:** `scripts/parity.mjs` carga en Chromium el `tokens.css` de la app y el generado, y compara el valor que **resuelve el navegador** para cada variable. Lo hace en tres modos: normal, movimiento reducido y acento Teal aplicado en tiempo real. Para cada variable de la app revisa que coincidan el nombre viejo de la app, el alias viejo generado y el nombre nuevo generado. Si una sola no coincide, falla. Para el navegador: `npx playwright install chromium`.
+**Parity** (`scripts/parity.mjs`) loads the app's `tokens.css` and the generated one in Chromium, and compares the value the **browser resolves** for every custom property. It runs in three modes: default, reduced motion, and the Teal accent applied at runtime. For each app property it checks that the app's old name, the generated deprecated alias and the generated new name all match. Needs a browser: `npx playwright install chromium`.
 
-## Cómo lo usa la app
+## Using it in the app
 
-Mientras dure la migración, el CSS generado trae los **nombres nuevos y los viejos** (como alias), así que la app funciona igual con cualquiera de los dos.
+```css
+@import 'gendy-tokens/tokens.css';
+```
 
-Hay una excepción: `AccentThemeService` (y el decorador de acento de Storybook) tienen que escribir los nombres nuevos, `--mb-color-accent-default` y `--mb-color-accent-on`. Los tonos derivados se calculan a partir de ellos, así que, si se escribe el nombre viejo, solo cambia el color base y no sus tonos.
+```ts
+import { BREAKPOINTS } from 'gendy-tokens/breakpoints';
+```
 
-## Versiones
+During the migration the generated CSS ships **both the new names and the old ones** (as aliases), so the app keeps working with either.
 
-[Semver](https://semver.org/lang/es/):
-- **mayor:** se quita o renombra un token (rompe a quien lo usa);
-- **menor:** tokens nuevos o un cambio de valor (cambia cómo se ve; va en el CHANGELOG con antes y después);
-- **parche:** descripciones, documentación o build sin cambio de salida.
+There is one exception: runtime theming. The code that sets the business accent must write the new names, `--mb-color-accent-default` and `--mb-color-accent-on`. The derived tones are computed from them, so writing the old name would change only the base color, not its tones.
 
-Ver [CHANGELOG.md](CHANGELOG.md).
+## Versioning
+
+[Semver](https://semver.org/):
+- **major:** a token is removed or renamed (breaks consumers);
+- **minor:** new tokens, a new output, or a value change (changes how things look; listed in the CHANGELOG with before and after);
+- **patch:** descriptions, docs or build changes with identical output.
+
+See [CHANGELOG.md](CHANGELOG.md).

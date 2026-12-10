@@ -1,11 +1,11 @@
 {
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "legacy": {
-    "$description": "Nombres anteriores a la taxonomía D7. Solo existen en CSS, como alias, y se quitan en v2.0.0",
-    "$deprecated": "Usa el token del nombre nuevo",
+    "$description": "Names from before the D7 naming taxonomy. They only exist in CSS, as aliases, and are removed in v2.0.0",
+    "$deprecated": "Use the token with the new name",
     "neutral-0": {
       "$value": "{color.neutral.0}",
-      "$deprecated": "Usa --mb-color-neutral-0",
+      "$deprecated": "Use --mb-color-neutral-0",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-0"
@@ -14,7 +14,7 @@
     },
     "neutral-50": {
       "$value": "{color.neutral.50}",
-      "$deprecated": "Usa --mb-color-neutral-50",
+      "$deprecated": "Use --mb-color-neutral-50",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-50"
@@ -23,7 +23,7 @@
     },
     "neutral-75": {
       "$value": "{color.neutral.75}",
-      "$deprecated": "Usa --mb-color-neutral-75",
+      "$deprecated": "Use --mb-color-neutral-75",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-75"
@@ -32,7 +32,7 @@
     },
     "neutral-100": {
       "$value": "{color.neutral.100}",
-      "$deprecated": "Usa --mb-color-neutral-100",
+      "$deprecated": "Use --mb-color-neutral-100",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-100"
@@ -41,7 +41,7 @@
     },
     "neutral-150": {
       "$value": "{color.neutral.150}",
-      "$deprecated": "Usa --mb-color-neutral-150",
+      "$deprecated": "Use --mb-color-neutral-150",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-150"
@@ -50,7 +50,7 @@
     },
     "neutral-200": {
       "$value": "{color.neutral.200}",
-      "$deprecated": "Usa --mb-color-neutral-200",
+      "$deprecated": "Use --mb-color-neutral-200",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-200"
@@ -59,7 +59,7 @@
     },
     "neutral-300": {
       "$value": "{color.neutral.300}",
-      "$deprecated": "Usa --mb-color-neutral-300",
+      "$deprecated": "Use --mb-color-neutral-300",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-300"
@@ -68,7 +68,7 @@
     },
     "neutral-400": {
       "$value": "{color.neutral.400}",
-      "$deprecated": "Usa --mb-color-neutral-400",
+      "$deprecated": "Use --mb-color-neutral-400",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-400"
@@ -77,7 +77,7 @@
     },
     "neutral-500": {
       "$value": "{color.neutral.500}",
-      "$deprecated": "Usa --mb-color-neutral-500",
+      "$deprecated": "Use --mb-color-neutral-500",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-500"
@@ -86,7 +86,7 @@
     },
     "neutral-600": {
       "$value": "{color.neutral.600}",
-      "$deprecated": "Usa --mb-color-neutral-600",
+      "$deprecated": "Use --mb-color-neutral-600",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-600"
@@ -95,7 +95,7 @@
     },
     "neutral-700": {
       "$value": "{color.neutral.700}",
-      "$deprecated": "Usa --mb-color-neutral-700",
+      "$deprecated": "Use --mb-color-neutral-700",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-700"
@@ -104,7 +104,7 @@
     },
     "neutral-900": {
       "$value": "{color.neutral.900}",
-      "$deprecated": "Usa --mb-color-neutral-900",
+      "$deprecated": "Use --mb-color-neutral-900",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-900"
@@ -113,7 +113,7 @@
     },
     "neutral-0-a10": {
       "$value": "{color.alpha.light-10}",
-      "$deprecated": "Usa --mb-color-alpha-light-10",
+      "$deprecated": "Use --mb-color-alpha-light-10",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-0-a10"
@@ -122,7 +122,7 @@
     },
     "neutral-900-a10": {
       "$value": "{color.alpha.dark-10}",
-      "$deprecated": "Usa --mb-color-alpha-dark-10",
+      "$deprecated": "Use --mb-color-alpha-dark-10",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-900-a10"
@@ -131,7 +131,7 @@
     },
     "neutral-900-a45": {
       "$value": "{color.alpha.dark-45}",
-      "$deprecated": "Usa --mb-color-alpha-dark-45",
+      "$deprecated": "Use --mb-color-alpha-dark-45",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-neutral-900-a45"
@@ -140,7 +140,7 @@
     },
     "plum-200": {
       "$value": "{color.plum.200}",
-      "$deprecated": "Usa --mb-color-plum-200",
+      "$deprecated": "Use --mb-color-plum-200",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-plum-200"
@@ -149,7 +149,7 @@
     },
     "plum-600": {
       "$value": "{color.plum.600}",
-      "$deprecated": "Usa --mb-color-plum-600",
+      "$deprecated": "Use --mb-color-plum-600",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-plum-600"
@@ -158,7 +158,7 @@
     },
     "amber-50": {
       "$value": "{color.amber.50}",
-      "$deprecated": "Usa --mb-color-amber-50",
+      "$deprecated": "Use --mb-color-amber-50",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-amber-50"
@@ -167,7 +167,7 @@
     },
     "amber-200": {
       "$value": "{color.amber.200}",
-      "$deprecated": "Usa --mb-color-amber-200",
+      "$deprecated": "Use --mb-color-amber-200",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-amber-200"
@@ -176,7 +176,7 @@
     },
     "amber-700": {
       "$value": "{color.amber.700}",
-      "$deprecated": "Usa --mb-color-amber-700",
+      "$deprecated": "Use --mb-color-amber-700",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-amber-700"
@@ -185,7 +185,7 @@
     },
     "amber-500": {
       "$value": "{color.amber.500}",
-      "$deprecated": "Usa --mb-color-amber-500",
+      "$deprecated": "Use --mb-color-amber-500",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-amber-500"
@@ -194,7 +194,7 @@
     },
     "green-50": {
       "$value": "{color.green.50}",
-      "$deprecated": "Usa --mb-color-green-50",
+      "$deprecated": "Use --mb-color-green-50",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-green-50"
@@ -203,7 +203,7 @@
     },
     "green-200": {
       "$value": "{color.green.200}",
-      "$deprecated": "Usa --mb-color-green-200",
+      "$deprecated": "Use --mb-color-green-200",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-green-200"
@@ -212,7 +212,7 @@
     },
     "green-700": {
       "$value": "{color.green.700}",
-      "$deprecated": "Usa --mb-color-green-700",
+      "$deprecated": "Use --mb-color-green-700",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-green-700"
@@ -221,7 +221,7 @@
     },
     "red-50": {
       "$value": "{color.red.50}",
-      "$deprecated": "Usa --mb-color-red-50",
+      "$deprecated": "Use --mb-color-red-50",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-red-50"
@@ -230,7 +230,7 @@
     },
     "red-200": {
       "$value": "{color.red.200}",
-      "$deprecated": "Usa --mb-color-red-200",
+      "$deprecated": "Use --mb-color-red-200",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-red-200"
@@ -239,7 +239,7 @@
     },
     "red-300": {
       "$value": "{color.red.300}",
-      "$deprecated": "Usa --mb-color-red-300",
+      "$deprecated": "Use --mb-color-red-300",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-red-300"
@@ -248,7 +248,7 @@
     },
     "red-700": {
       "$value": "{color.red.700}",
-      "$deprecated": "Usa --mb-color-red-700",
+      "$deprecated": "Use --mb-color-red-700",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-red-700"
@@ -257,7 +257,7 @@
     },
     "blue-50": {
       "$value": "{color.blue.50}",
-      "$deprecated": "Usa --mb-color-blue-50",
+      "$deprecated": "Use --mb-color-blue-50",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-blue-50"
@@ -266,7 +266,7 @@
     },
     "blue-200": {
       "$value": "{color.blue.200}",
-      "$deprecated": "Usa --mb-color-blue-200",
+      "$deprecated": "Use --mb-color-blue-200",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-blue-200"
@@ -275,7 +275,7 @@
     },
     "blue-700": {
       "$value": "{color.blue.700}",
-      "$deprecated": "Usa --mb-color-blue-700",
+      "$deprecated": "Use --mb-color-blue-700",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-blue-700"
@@ -284,7 +284,7 @@
     },
     "color-bg": {
       "$value": "{color.background.page}",
-      "$deprecated": "Usa --mb-color-background-page",
+      "$deprecated": "Use --mb-color-background-page",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-color-bg"
@@ -293,7 +293,7 @@
     },
     "color-surface": {
       "$value": "{color.surface.default}",
-      "$deprecated": "Usa --mb-color-surface-default",
+      "$deprecated": "Use --mb-color-surface-default",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-color-surface"
@@ -302,7 +302,7 @@
     },
     "color-border": {
       "$value": "{color.border.default}",
-      "$deprecated": "Usa --mb-color-border-default",
+      "$deprecated": "Use --mb-color-border-default",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-color-border"
@@ -311,7 +311,7 @@
     },
     "color-text": {
       "$value": "{color.text.default}",
-      "$deprecated": "Usa --mb-color-text-default",
+      "$deprecated": "Use --mb-color-text-default",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-color-text"
@@ -320,7 +320,7 @@
     },
     "brand": {
       "$value": "{color.brand.default}",
-      "$deprecated": "Usa --mb-color-brand-default",
+      "$deprecated": "Use --mb-color-brand-default",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-brand"
@@ -329,7 +329,7 @@
     },
     "brand-strong": {
       "$value": "{color.brand.strong}",
-      "$deprecated": "Usa --mb-color-brand-strong",
+      "$deprecated": "Use --mb-color-brand-strong",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-brand-strong"
@@ -338,7 +338,7 @@
     },
     "accent": {
       "$value": "{color.accent.default}",
-      "$deprecated": "Usa --mb-color-accent-default",
+      "$deprecated": "Use --mb-color-accent-default",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-accent"
@@ -347,7 +347,7 @@
     },
     "on-accent": {
       "$value": "{color.accent.on}",
-      "$deprecated": "Usa --mb-color-accent-on",
+      "$deprecated": "Use --mb-color-accent-on",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-accent"
@@ -356,7 +356,7 @@
     },
     "accent-strong": {
       "$value": "{color.accent.strong}",
-      "$deprecated": "Usa --mb-color-accent-strong",
+      "$deprecated": "Use --mb-color-accent-strong",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-accent-strong"
@@ -365,7 +365,7 @@
     },
     "accent-border": {
       "$value": "{color.accent.border}",
-      "$deprecated": "Usa --mb-color-accent-border",
+      "$deprecated": "Use --mb-color-accent-border",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-accent-border"
@@ -374,7 +374,7 @@
     },
     "accent-soft": {
       "$value": "{color.accent.soft}",
-      "$deprecated": "Usa --mb-color-accent-soft",
+      "$deprecated": "Use --mb-color-accent-soft",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-accent-soft"
@@ -383,7 +383,7 @@
     },
     "accent-subtle": {
       "$value": "{color.accent.subtle}",
-      "$deprecated": "Usa --mb-color-accent-subtle",
+      "$deprecated": "Use --mb-color-accent-subtle",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-accent-subtle"
@@ -392,7 +392,7 @@
     },
     "tone-warning": {
       "$value": "{color.status.warning.bg}",
-      "$deprecated": "Usa --mb-color-status-warning-bg",
+      "$deprecated": "Use --mb-color-status-warning-bg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-tone-warning"
@@ -401,7 +401,7 @@
     },
     "tone-warning-border": {
       "$value": "{color.status.warning.border}",
-      "$deprecated": "Usa --mb-color-status-warning-border",
+      "$deprecated": "Use --mb-color-status-warning-border",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-tone-warning-border"
@@ -410,7 +410,7 @@
     },
     "on-warning": {
       "$value": "{color.status.warning.fg}",
-      "$deprecated": "Usa --mb-color-status-warning-fg",
+      "$deprecated": "Use --mb-color-status-warning-fg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-warning"
@@ -419,7 +419,7 @@
     },
     "tone-success": {
       "$value": "{color.status.success.bg}",
-      "$deprecated": "Usa --mb-color-status-success-bg",
+      "$deprecated": "Use --mb-color-status-success-bg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-tone-success"
@@ -428,7 +428,7 @@
     },
     "on-success": {
       "$value": "{color.status.success.fg}",
-      "$deprecated": "Usa --mb-color-status-success-fg",
+      "$deprecated": "Use --mb-color-status-success-fg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-success"
@@ -437,7 +437,7 @@
     },
     "tone-danger": {
       "$value": "{color.status.danger.bg}",
-      "$deprecated": "Usa --mb-color-status-danger-bg",
+      "$deprecated": "Use --mb-color-status-danger-bg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-tone-danger"
@@ -446,7 +446,7 @@
     },
     "tone-danger-border": {
       "$value": "{color.status.danger.border}",
-      "$deprecated": "Usa --mb-color-status-danger-border",
+      "$deprecated": "Use --mb-color-status-danger-border",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-tone-danger-border"
@@ -455,7 +455,7 @@
     },
     "on-danger": {
       "$value": "{color.status.danger.fg}",
-      "$deprecated": "Usa --mb-color-status-danger-fg",
+      "$deprecated": "Use --mb-color-status-danger-fg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-danger"
@@ -464,7 +464,7 @@
     },
     "tone-info": {
       "$value": "{color.status.info.bg}",
-      "$deprecated": "Usa --mb-color-status-info-bg",
+      "$deprecated": "Use --mb-color-status-info-bg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-tone-info"
@@ -473,7 +473,7 @@
     },
     "on-info": {
       "$value": "{color.status.info.fg}",
-      "$deprecated": "Usa --mb-color-status-info-fg",
+      "$deprecated": "Use --mb-color-status-info-fg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-info"
@@ -482,7 +482,7 @@
     },
     "tone-neutral": {
       "$value": "{color.status.neutral.bg}",
-      "$deprecated": "Usa --mb-color-status-neutral-bg",
+      "$deprecated": "Use --mb-color-status-neutral-bg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-tone-neutral"
@@ -491,7 +491,7 @@
     },
     "on-neutral": {
       "$value": "{color.status.neutral.fg}",
-      "$deprecated": "Usa --mb-color-status-neutral-fg",
+      "$deprecated": "Use --mb-color-status-neutral-fg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-neutral"
@@ -500,7 +500,7 @@
     },
     "tone-accent": {
       "$value": "{color.status.accent.bg}",
-      "$deprecated": "Usa --mb-color-status-accent-bg",
+      "$deprecated": "Use --mb-color-status-accent-bg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-tone-accent"
@@ -509,7 +509,7 @@
     },
     "on-accent-tone": {
       "$value": "{color.status.accent.fg}",
-      "$deprecated": "Usa --mb-color-status-accent-fg",
+      "$deprecated": "Use --mb-color-status-accent-fg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-accent-tone"
@@ -518,7 +518,7 @@
     },
     "chart-attended": {
       "$value": "{color.chart.attended}",
-      "$deprecated": "Usa --mb-color-chart-attended",
+      "$deprecated": "Use --mb-color-chart-attended",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-chart-attended"
@@ -527,7 +527,7 @@
     },
     "chart-no-show": {
       "$value": "{color.chart.no-show}",
-      "$deprecated": "Usa --mb-color-chart-no-show",
+      "$deprecated": "Use --mb-color-chart-no-show",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-chart-no-show"
@@ -536,7 +536,7 @@
     },
     "chart-cancelled": {
       "$value": "{color.chart.cancelled}",
-      "$deprecated": "Usa --mb-color-chart-cancelled",
+      "$deprecated": "Use --mb-color-chart-cancelled",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-chart-cancelled"
@@ -545,7 +545,7 @@
     },
     "chart-upcoming": {
       "$value": "{color.chart.upcoming}",
-      "$deprecated": "Usa --mb-color-chart-upcoming",
+      "$deprecated": "Use --mb-color-chart-upcoming",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-chart-upcoming"
@@ -554,7 +554,7 @@
     },
     "chart-bar": {
       "$value": "{color.chart.bar}",
-      "$deprecated": "Usa --mb-color-chart-bar",
+      "$deprecated": "Use --mb-color-chart-bar",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-chart-bar"
@@ -563,7 +563,7 @@
     },
     "chart-track": {
       "$value": "{color.chart.track}",
-      "$deprecated": "Usa --mb-color-chart-track",
+      "$deprecated": "Use --mb-color-chart-track",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-chart-track"
@@ -572,7 +572,7 @@
     },
     "color-inverse": {
       "$value": "{color.inverse.bg}",
-      "$deprecated": "Usa --mb-color-inverse-bg",
+      "$deprecated": "Use --mb-color-inverse-bg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-color-inverse"
@@ -581,7 +581,7 @@
     },
     "on-inverse": {
       "$value": "{color.inverse.fg}",
-      "$deprecated": "Usa --mb-color-inverse-fg",
+      "$deprecated": "Use --mb-color-inverse-fg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-inverse"
@@ -590,7 +590,7 @@
     },
     "on-inverse-success": {
       "$value": "{color.inverse.fg-success}",
-      "$deprecated": "Usa --mb-color-inverse-fg-success",
+      "$deprecated": "Use --mb-color-inverse-fg-success",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-inverse-success"
@@ -599,7 +599,7 @@
     },
     "on-inverse-info": {
       "$value": "{color.inverse.fg-info}",
-      "$deprecated": "Usa --mb-color-inverse-fg-info",
+      "$deprecated": "Use --mb-color-inverse-fg-info",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-inverse-info"
@@ -608,7 +608,7 @@
     },
     "on-inverse-danger": {
       "$value": "{color.inverse.fg-danger}",
-      "$deprecated": "Usa --mb-color-inverse-fg-danger",
+      "$deprecated": "Use --mb-color-inverse-fg-danger",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-inverse-danger"
@@ -617,7 +617,7 @@
     },
     "on-inverse-accent": {
       "$value": "{color.inverse.fg-accent}",
-      "$deprecated": "Usa --mb-color-inverse-fg-accent",
+      "$deprecated": "Use --mb-color-inverse-fg-accent",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-on-inverse-accent"
@@ -626,7 +626,7 @@
     },
     "inverse-hover": {
       "$value": "{color.inverse.hover}",
-      "$deprecated": "Usa --mb-color-inverse-hover",
+      "$deprecated": "Use --mb-color-inverse-hover",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-inverse-hover"
@@ -635,7 +635,7 @@
     },
     "color-edge-subtle": {
       "$value": "{color.border.translucent}",
-      "$deprecated": "Usa --mb-color-border-translucent",
+      "$deprecated": "Use --mb-color-border-translucent",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-color-edge-subtle"
@@ -644,7 +644,7 @@
     },
     "color-scrim": {
       "$value": "{color.overlay.scrim}",
-      "$deprecated": "Usa --mb-color-overlay-scrim",
+      "$deprecated": "Use --mb-color-overlay-scrim",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-color-scrim"
@@ -653,7 +653,7 @@
     },
     "focus-ring": {
       "$value": "{shadow.focus}",
-      "$deprecated": "Usa --mb-shadow-focus",
+      "$deprecated": "Use --mb-shadow-focus",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-focus-ring"
@@ -662,7 +662,7 @@
     },
     "font-display": {
       "$value": "{font.family.display}",
-      "$deprecated": "Usa --mb-font-family-display",
+      "$deprecated": "Use --mb-font-family-display",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-font-display"
@@ -671,7 +671,7 @@
     },
     "font-sans": {
       "$value": "{font.family.body}",
-      "$deprecated": "Usa --mb-font-family-body",
+      "$deprecated": "Use --mb-font-family-body",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-font-sans"
@@ -680,7 +680,7 @@
     },
     "text-display": {
       "$value": "{font.size.display}",
-      "$deprecated": "Usa --mb-font-size-display",
+      "$deprecated": "Use --mb-font-size-display",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-text-display"
@@ -689,7 +689,7 @@
     },
     "leading-display": {
       "$value": "{line-height.display}",
-      "$deprecated": "Usa --mb-line-height-display",
+      "$deprecated": "Use --mb-line-height-display",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-leading-display"
@@ -698,7 +698,7 @@
     },
     "text-title-lg": {
       "$value": "{font.size.title-lg}",
-      "$deprecated": "Usa --mb-font-size-title-lg",
+      "$deprecated": "Use --mb-font-size-title-lg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-text-title-lg"
@@ -707,7 +707,7 @@
     },
     "leading-title-lg": {
       "$value": "{line-height.title-lg}",
-      "$deprecated": "Usa --mb-line-height-title-lg",
+      "$deprecated": "Use --mb-line-height-title-lg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-leading-title-lg"
@@ -716,7 +716,7 @@
     },
     "text-title": {
       "$value": "{font.size.title}",
-      "$deprecated": "Usa --mb-font-size-title",
+      "$deprecated": "Use --mb-font-size-title",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-text-title"
@@ -725,7 +725,7 @@
     },
     "leading-title": {
       "$value": "{line-height.title}",
-      "$deprecated": "Usa --mb-line-height-title",
+      "$deprecated": "Use --mb-line-height-title",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-leading-title"
@@ -734,7 +734,7 @@
     },
     "text-subtitle": {
       "$value": "{font.size.subtitle}",
-      "$deprecated": "Usa --mb-font-size-subtitle",
+      "$deprecated": "Use --mb-font-size-subtitle",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-text-subtitle"
@@ -743,7 +743,7 @@
     },
     "leading-subtitle": {
       "$value": "{line-height.subtitle}",
-      "$deprecated": "Usa --mb-line-height-subtitle",
+      "$deprecated": "Use --mb-line-height-subtitle",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-leading-subtitle"
@@ -752,7 +752,7 @@
     },
     "text-body": {
       "$value": "{font.size.body}",
-      "$deprecated": "Usa --mb-font-size-body",
+      "$deprecated": "Use --mb-font-size-body",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-text-body"
@@ -761,7 +761,7 @@
     },
     "leading-body": {
       "$value": "{line-height.body}",
-      "$deprecated": "Usa --mb-line-height-body",
+      "$deprecated": "Use --mb-line-height-body",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-leading-body"
@@ -770,7 +770,7 @@
     },
     "text-body-sm": {
       "$value": "{font.size.body-sm}",
-      "$deprecated": "Usa --mb-font-size-body-sm",
+      "$deprecated": "Use --mb-font-size-body-sm",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-text-body-sm"
@@ -779,7 +779,7 @@
     },
     "leading-body-sm": {
       "$value": "{line-height.body-sm}",
-      "$deprecated": "Usa --mb-line-height-body-sm",
+      "$deprecated": "Use --mb-line-height-body-sm",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-leading-body-sm"
@@ -788,7 +788,7 @@
     },
     "text-label": {
       "$value": "{font.size.label}",
-      "$deprecated": "Usa --mb-font-size-label",
+      "$deprecated": "Use --mb-font-size-label",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-text-label"
@@ -797,7 +797,7 @@
     },
     "leading-label": {
       "$value": "{line-height.label}",
-      "$deprecated": "Usa --mb-line-height-label",
+      "$deprecated": "Use --mb-line-height-label",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-leading-label"
@@ -806,7 +806,7 @@
     },
     "text-caption": {
       "$value": "{font.size.caption}",
-      "$deprecated": "Usa --mb-font-size-caption",
+      "$deprecated": "Use --mb-font-size-caption",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-text-caption"
@@ -815,7 +815,7 @@
     },
     "leading-caption": {
       "$value": "{line-height.caption}",
-      "$deprecated": "Usa --mb-line-height-caption",
+      "$deprecated": "Use --mb-line-height-caption",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-leading-caption"
@@ -824,7 +824,7 @@
     },
     "text-lead": {
       "$value": "{font.size.lead}",
-      "$deprecated": "Usa --mb-font-size-lead",
+      "$deprecated": "Use --mb-font-size-lead",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-text-lead"
@@ -833,7 +833,7 @@
     },
     "leading-lead": {
       "$value": "{line-height.lead}",
-      "$deprecated": "Usa --mb-line-height-lead",
+      "$deprecated": "Use --mb-line-height-lead",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-leading-lead"
@@ -842,7 +842,7 @@
     },
     "leading-hint": {
       "$value": "{line-height.hint}",
-      "$deprecated": "Usa --mb-line-height-hint",
+      "$deprecated": "Use --mb-line-height-hint",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-leading-hint"
@@ -851,7 +851,7 @@
     },
     "border-width": {
       "$value": "{border.width.default}",
-      "$deprecated": "Usa --mb-border-width-default",
+      "$deprecated": "Use --mb-border-width-default",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-border-width"
@@ -860,7 +860,7 @@
     },
     "touch-target": {
       "$value": "{size.touch-target}",
-      "$deprecated": "Usa --mb-size-touch-target",
+      "$deprecated": "Use --mb-size-touch-target",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-touch-target"
@@ -869,7 +869,7 @@
     },
     "control-height": {
       "$value": "{size.control}",
-      "$deprecated": "Usa --mb-size-control",
+      "$deprecated": "Use --mb-size-control",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-control-height"
@@ -878,7 +878,7 @@
     },
     "content-max": {
       "$value": "{layout.content-max}",
-      "$deprecated": "Usa --mb-layout-content-max",
+      "$deprecated": "Use --mb-layout-content-max",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-content-max"
@@ -887,7 +887,7 @@
     },
     "sheet-width": {
       "$value": "{sheet.width.default}",
-      "$deprecated": "Usa --mb-sheet-width-default",
+      "$deprecated": "Use --mb-sheet-width-default",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-sheet-width"
@@ -896,7 +896,7 @@
     },
     "reading-max": {
       "$value": "{layout.reading-max}",
-      "$deprecated": "Usa --mb-layout-reading-max",
+      "$deprecated": "Use --mb-layout-reading-max",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-reading-max"
@@ -905,7 +905,7 @@
     },
     "progress-height": {
       "$value": "{progress-steps.height}",
-      "$deprecated": "Usa --mb-progress-steps-height",
+      "$deprecated": "Use --mb-progress-steps-height",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-progress-height"
@@ -914,7 +914,7 @@
     },
     "action-max": {
       "$value": "{layout.action-max}",
-      "$deprecated": "Usa --mb-layout-action-max",
+      "$deprecated": "Use --mb-layout-action-max",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-action-max"
@@ -923,7 +923,7 @@
     },
     "list-pane-width": {
       "$value": "{layout.list-pane}",
-      "$deprecated": "Usa --mb-layout-list-pane",
+      "$deprecated": "Use --mb-layout-list-pane",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-list-pane-width"
@@ -932,7 +932,7 @@
     },
     "field-narrow": {
       "$value": "{field.width-narrow}",
-      "$deprecated": "Usa --mb-field-width-narrow",
+      "$deprecated": "Use --mb-field-width-narrow",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-field-narrow"
@@ -941,7 +941,7 @@
     },
     "icon-tile-sm": {
       "$value": "{icon-tile.size.sm}",
-      "$deprecated": "Usa --mb-icon-tile-size-sm",
+      "$deprecated": "Use --mb-icon-tile-size-sm",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-icon-tile-sm"
@@ -950,7 +950,7 @@
     },
     "icon-tile-lg": {
       "$value": "{icon-tile.size.lg}",
-      "$deprecated": "Usa --mb-icon-tile-size-lg",
+      "$deprecated": "Use --mb-icon-tile-size-lg",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-icon-tile-lg"
@@ -959,7 +959,7 @@
     },
     "nav-rail-width": {
       "$value": "{app-nav.rail-width}",
-      "$deprecated": "Usa --mb-app-nav-rail-width",
+      "$deprecated": "Use --mb-app-nav-rail-width",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-nav-rail-width"
@@ -968,7 +968,7 @@
     },
     "nav-sidebar-width": {
       "$value": "{app-nav.sidebar-width}",
-      "$deprecated": "Usa --mb-app-nav-sidebar-width",
+      "$deprecated": "Use --mb-app-nav-sidebar-width",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-nav-sidebar-width"
@@ -977,7 +977,7 @@
     },
     "nav-bar-height": {
       "$value": "{app-nav.bar-height}",
-      "$deprecated": "Usa --mb-app-nav-bar-height",
+      "$deprecated": "Use --mb-app-nav-bar-height",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-nav-bar-height"
@@ -986,7 +986,7 @@
     },
     "nav-bar-gap": {
       "$value": "{app-nav.bar-gap}",
-      "$deprecated": "Usa --mb-app-nav-bar-gap",
+      "$deprecated": "Use --mb-app-nav-bar-gap",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-nav-bar-gap"
@@ -995,7 +995,7 @@
     },
     "ease-out": {
       "$value": "{easing.out}",
-      "$deprecated": "Usa --mb-easing-out",
+      "$deprecated": "Use --mb-easing-out",
       "$extensions": {
         "app.gendy": {
           "cssName": "--mb-ease-out"

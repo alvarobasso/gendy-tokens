@@ -1,6 +1,6 @@
 {
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
-  "$description": "Tema de acento \"Verde\" (ACCENT_OPTIONS de la app). Solo cambia color.accent.default; el texto encima (color.accent.on) y los tonos derivados se calculan en el build y, en la app, en tiempo real (AccentThemeService).",
+  "$description": "Accent theme \"Verde\" (ACCENT_OPTIONS in the app). Only color.accent.default changes; the text on top (color.accent.on) and the derived tones are computed in the build and, in the app, at runtime (AccentThemeService).",
   "color": {
     "accent": {
       "default": {
