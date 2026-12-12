@@ -2,6 +2,19 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.0.0] · 2026-12-12
+
+No visual change: exact parity with 1.1.0 for every name that remains (450 comparisons in 3 modes). The app had already moved all its uses to the new names.
+
+### Removed
+- **The 111 deprecated aliases** (`tokens/legacy.json`), names from before the naming taxonomy, such as `--mb-tone-warning`. Use the new name each one pointed to: `--mb-color-status-warning-bg`. The full mapping stays in [`tokens/legacy.json` at v1.1.0](https://github.com/alvarobasso/gendy-tokens/blob/v1.1.0/tokens/legacy.json).
+- `dist/ts/breakpoints.ts` and its export `gendy-tokens/breakpoints.ts`, deprecated in 1.1.0. Use `gendy-tokens/breakpoints`.
+- The `cssName` key of `$extensions["app.gendy"]`, which only the aliases used.
+
+### Changed
+- Font family names are quoted as in the app's original CSS: `'Outfit'` instead of `Outfit`. The browser treats both as the same font.
+- `npm run parity` now compares the build with a previous version (`v1.1.0` by default, read from git) instead of the app's `tokens.css`, which the app no longer has. A removed name is only accepted if that version marked it deprecated.
+
 ## [1.1.0] · 2026-12-10
 
 No visual change: exact parity with the app, as in 1.0.0.

@@ -1,49 +1,52 @@
-// Parity check: the generated CSS resolves exactly like the app's own tokens.css.
-// Usage: node scripts/parity.mjs <path to the app's src/styles/tokens.css>
+// Parity check: the generated CSS resolves exactly like a previous version of this package.
+// Usage: node scripts/parity.mjs <git ref>        e.g. v1.1.0 (reads <ref>:dist/css/tokens.css)
+//        node scripts/parity.mjs <path to a .css>  any reference file
 //
-// For every custom property in the app it compares, in Chromium, the value the browser resolves:
-//   app (old name)  =  generated (old name, deprecated alias)  =  generated (new name)
-// in 3 modes: default, reduced motion, and the Teal accent (#1F6F6B) applied the way the app does at runtime.
+// v1.1.0 is the reference: it had exact parity with the app's own tokens.css before the app moved to this package.
+// In Chromium, for every custom property in both files, it compares the value the browser resolves, in 3 modes:
+// default, reduced motion, and the Teal accent (#1F6F6B) applied the way the app does at runtime.
+// A name in the reference but not in the build is only allowed if the reference marked it deprecated.
 // Exits with code 1 if anything differs.
 import { chromium } from 'playwright';
 import { readFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 
-const appCssPath = process.argv[2];
-if (!appCssPath) { console.error('Usage: node scripts/parity.mjs <path to the app\'s src/styles/tokens.css>'); process.exit(2); }
-const appCss = await readFile(appCssPath, 'utf8');
+const ref = process.argv[2];
+if (!ref) { console.error('Usage: node scripts/parity.mjs <git ref | path to a .css>'); process.exit(2); }
+const refCss = existsSync(ref) ? await readFile(ref, 'utf8') : execFileSync('git', ['show', `${ref}:dist/css/tokens.css`], { encoding: 'utf8' });
 const genCss = await readFile('dist/css/tokens.css', 'utf8');
 
-// $type of every CSS name (new and old), read from the tokens.
-const EXT = 'app.gendy';
-const typeOf = new Map(); // CSS name → $type
-const newOf = new Map();  // old name → new name
-const byPath = new Map();
+// $type of every CSS name, read from the tokens.
+const typeOf = new Map();
 function walk(node, path, inherited) {
   const type = node.$type ?? inherited;
-  if ('$value' in node) { byPath.set(path.join('.'), { node, type }); return; }
+  if ('$value' in node) { typeOf.set(`--mb-${path.join('-')}`, type); return; }
   for (const [k, v] of Object.entries(node)) if (!k.startsWith('$') && v && typeof v === 'object') walk(v, [...path, k], type);
 }
-for (const f of ['primitive', 'semantic', 'component', 'legacy']) walk(JSON.parse(await readFile(`tokens/${f}.json`, 'utf8')), [], undefined);
-const cssName = (p) => `--mb-${p.replace(/\./g, '-')}`;
-for (const [p, { node, type }] of byPath) {
-  if (p.startsWith('legacy.')) {
-    const target = node.$value.slice(1, -1);
-    newOf.set(node.$extensions[EXT].cssName, cssName(target));
-  } else typeOf.set(cssName(p), type);
-}
-for (const [oldName, newName] of newOf) typeOf.set(oldName, typeOf.get(newName));
-const typeOfName = (n) => typeOf.get(n) ?? typeOf.get(newOf.get(n) ?? n);
+for (const f of ['primitive', 'semantic', 'component']) walk(JSON.parse(await readFile(`tokens/${f}.json`, 'utf8')), [], undefined);
 
-const appNames = [...new Set([...appCss.matchAll(/^\s*(--mb-[a-z0-9-]+)\s*:/gm)].map((m) => m[1]))];
+const names = (css) => [...new Set([...css.replace(/@media[^{]+\{[\s\S]*?\}\s*\}/g, '').matchAll(/^\s*(--mb-[a-z0-9-]+)\s*:/gm)].map((m) => m[1]))];
+// Deprecated in the reference: the "Deprecated aliases" section (1.x) or a "Use --mb-…" note.
+const deprecatedSection = refCss.split(/\/\*[^*]*Deprecated aliases/)[1] ?? '';
+const deprecated = new Set([...names(deprecatedSection), ...[...refCss.matchAll(/^\s*(--mb-[a-z0-9-]+)\s*:[^;]*;\s*\/\*\s*Use --mb-/gm)].map((m) => m[1])]);
+const refNames = names(refCss);
+const genNames = names(genCss);
+const common = refNames.filter((n) => genNames.includes(n));
+const removed = refNames.filter((n) => !genNames.includes(n));
+const added = genNames.filter((n) => !refNames.includes(n));
+
 const probeProp = { color: 'color', dimension: 'width', duration: 'transition-duration', cubicBezier: 'transition-timing-function', fontFamily: 'font-family', fontWeight: 'font-weight', number: 'z-index', shadow: 'box-shadow' };
+// Quoted and unquoted family names are the same font: "Outfit" = Outfit.
+const normalize = (type, v) => (type === 'fontFamily' ? v.replace(/["']/g, '') : v);
 
-async function resolveAll(page, names) {
-  return page.evaluate(({ names, probeProp }) => {
+async function resolveAll(page, list) {
+  return page.evaluate(({ list, probeProp }) => {
     const probe = document.createElement('div');
     probe.style.cssText = 'position:relative;font-size:16px';
     document.body.append(probe);
     const out = {};
-    for (const [name, type] of names) {
+    for (const [name, type] of list) {
       const prop = name.startsWith('--mb-letter-spacing') ? 'letter-spacing' : probeProp[type] ?? 'width';
       probe.style.setProperty(prop, `var(${name})`);
       const raw = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
@@ -52,44 +55,40 @@ async function resolveAll(page, names) {
     }
     probe.remove();
     return out;
-  }, { names, probeProp });
+  }, { list, probeProp });
 }
 
-const TEAL = '#1F6F6B';
-const modes = {
-  default: { app: {}, gen: {} },
-  'reduced motion': { reducedMotion: 'reduce', app: {}, gen: {} },
-  'Teal accent': { app: { '--mb-accent': TEAL, '--mb-on-accent': '#FFFFFF' }, gen: { '--mb-color-accent-default': TEAL, '--mb-color-accent-on': '#FFFFFF' } },
-};
+const TEAL = { '--mb-color-accent-default': '#1F6F6B', '--mb-color-accent-on': '#FFFFFF' };
+const modes = { default: {}, 'reduced motion': { reducedMotion: 'reduce' }, 'Teal accent': { vars: TEAL } };
 
 const browser = await chromium.launch();
 let problems = 0;
 let checks = 0;
-for (const [mode, cfg] of Modes()) {
+for (const [mode, cfg] of Object.entries(modes)) {
   const results = {};
-  for (const [side, css] of [['app', appCss], ['gen', genCss]]) {
+  for (const [side, css] of [['ref', refCss], ['gen', genCss]]) {
     const page = await browser.newPage();
     if (cfg.reducedMotion) await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.setContent(`<!doctype html><style>${css}</style><body></body>`);
-    await page.evaluate((vars) => { for (const [k, v] of Object.entries(vars)) document.documentElement.style.setProperty(k, v); }, cfg[side]);
-    const names = side === 'app' ? appNames : [...appNames, ...appNames.map((n) => newOf.get(n) ?? n)];
-    results[side] = await resolveAll(page, [...new Set(names)].map((n) => [n, typeOfName(n)]));
+    await page.evaluate((vars) => { for (const [k, v] of Object.entries(vars)) document.documentElement.style.setProperty(k, v); }, cfg.vars ?? {});
+    results[side] = await resolveAll(page, common.map((n) => [n, typeOf.get(n)]));
     await page.close();
   }
-  for (const name of appNames) {
-    const expected = results.app[name];
-    for (const genName of new Set([name, newOf.get(name) ?? name])) {
-      checks++;
-      const got = results.gen[genName];
-      if (got !== expected) { problems++; console.log(`✗ [${mode}] ${genName}${genName !== name ? ` (was ${name})` : ''}: app ${expected} · generated ${got}`); }
-    }
+  for (const name of common) {
+    checks++;
+    const type = typeOf.get(name);
+    const [a, b] = [results.ref[name], results.gen[name]];
+    if (normalize(type, a) !== normalize(type, b)) { problems++; console.log(`✗ [${mode}] ${name}: ${ref} ${a} · generated ${b}`); }
   }
 }
-function* Modes() { yield* Object.entries(modes); }
 await browser.close();
 
-const missing = appNames.filter((n) => !typeOfName(n));
-if (missing.length) { problems += missing.length; console.log(`✗ No token in this repo for: ${missing.join(', ')}`); }
-console.log(`${appNames.length} app custom properties · ${checks} comparisons in ${Object.keys(modes).length} modes`);
-console.log(problems === 0 ? '✓ Exact parity: the generated CSS resolves exactly like the app' : `✗ ${problems} differences`);
+const untyped = common.filter((n) => !typeOf.get(n));
+if (untyped.length) { problems += untyped.length; console.log(`✗ No token in this repo for: ${untyped.join(', ')}`); }
+const removedUnannounced = removed.filter((n) => !deprecated.has(n));
+if (removedUnannounced.length) { problems += removedUnannounced.length; console.log(`✗ Removed without being deprecated in ${ref}: ${removedUnannounced.join(', ')}`); }
+console.log(`Reference ${ref}: ${refNames.length} custom properties · ${checks} comparisons in ${Object.keys(modes).length} modes`);
+if (removed.length > removedUnannounced.length) console.log(`Removed (deprecated in ${ref}): ${removed.length - removedUnannounced.length}`);
+if (added.length) console.log(`Added: ${added.join(', ')}`);
+console.log(problems === 0 ? `✓ Exact parity with ${ref}` : `✗ ${problems} differences`);
 process.exit(problems === 0 ? 0 : 1);

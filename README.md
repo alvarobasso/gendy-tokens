@@ -20,7 +20,6 @@ tokens/*.json  (DTCG 2025.10, edited by hand)
 | **Primitive** | `tokens/primitive.json` | Raw palette: `color.neutral.50`, `color.plum.600`, alpha colors | Semantic tokens only, as alias sources |
 | **Semantic** | `tokens/semantic.json` | What a value is for: `color.text.muted`, `color.status.warning.bg`, `space.4`, `typography.body` | Components, screens and Figma |
 | **Component** | `tokens/component.json` | Sizes owned by one component: `app-nav.bar-height`, `sheet.width.lg` | That component |
-| Deprecated | `tokens/legacy.json` | Names from before the current naming, marked `$deprecated` | CSS only, during the migration. Removed in v2.0.0 |
 
 Semantic tokens are aliases: `color.background.page` holds `{color.neutral.50}`, and the actual color lives once, in `primitive.json`.
 
@@ -53,7 +52,6 @@ DTCG describes token values; it has no CSS functions. What the app needs and the
 | `css` | A CSS expression the app needs live: `color-mix()` with the business accent, `env()` for the iPhone safe area |
 | `reducedMotion` | Value under `prefers-reduced-motion: reduce` (durations drop to 0) |
 | `cssUnit` | CSS unit for a `number` token. Letter spacing is in `em`, which a DTCG dimension does not allow |
-| `cssName` | CSS name of a deprecated alias |
 | `cssClass`, `lineHeightToken`, `letterSpacingToken` | Link each `typography` token to its `.mb-text-*` class and to its standalone tokens |
 
 **Computed colors have one source.** For a `color-mix()` token, the expression is the source. The build computes the color from it and fails if the stored `$value` does not match; `npm run build:fix` rewrites it.
@@ -64,11 +62,13 @@ DTCG describes token values; it has no CSS functions. What the app needs and the
 npm install
 npm run build       # generate dist/ (and check computed colors)
 npm run build:fix   # rewrite out-of-sync computed colors, then build
-npm run parity      # compare with ../gendy/src/styles/tokens.css
+npm run parity      # compare with the previous version (v1.1.0)
 npm run check       # build + parity
 ```
 
-**Parity** (`scripts/parity.mjs`) loads the app's `tokens.css` and the generated one in Chromium, and compares the value the **browser resolves** for every custom property. It runs in three modes: default, reduced motion, and the Teal accent applied at runtime. For each app property it checks that the app's old name, the generated deprecated alias and the generated new name all match. Needs a browser: `npx playwright install chromium`.
+**Parity** (`scripts/parity.mjs`) loads a reference version and the generated CSS in Chromium, and compares the value the **browser resolves** for every custom property they share. It runs in three modes: default, reduced motion, and the Teal accent applied at runtime. A name missing from the build is only allowed if the reference marked it deprecated. The reference is `v1.1.0`, read from git: that version matched the app's own `tokens.css` exactly before the app moved to this package. Quoted and unquoted font names count as the same font. Needs a browser: `npx playwright install chromium`.
+
+Before a release that should not change how things look, run `npm run check`. A release that does change values is compared the same way, and the differences it reports go to the CHANGELOG with before and after.
 
 ## Using it in the app
 
@@ -80,9 +80,9 @@ npm run check       # build + parity
 import { BREAKPOINTS } from 'gendy-tokens/breakpoints';
 ```
 
-During the migration the generated CSS ships **both the new names and the old ones** (as aliases), so the app keeps working with either.
+**Runtime theming:** the code that sets the business accent writes `--mb-color-accent-default` and `--mb-color-accent-on`. The derived tones (`strong`, `border`, `soft`, `subtle`) are computed from them in CSS.
 
-There is one exception: runtime theming. The code that sets the business accent must write the new names, `--mb-color-accent-default` and `--mb-color-accent-on`. The derived tones are computed from them, so writing the old name would change only the base color, not its tones.
+The names from before the current naming (for example `--mb-tone-warning`) were removed in 2.0.0. The CHANGELOG for 1.0.0 explains them, and the [taxonomy mapping](https://github.com/alvarobasso/gendy-tokens/blob/v1.1.0/tokens/legacy.json) is kept in the v1.1.0 tag.
 
 ## Versioning
 
