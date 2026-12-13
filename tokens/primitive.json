@@ -39,7 +39,8 @@
           ],
           "alpha": 1,
           "hex": "#f7f4f1"
-        }
+        },
+        "$deprecated": "Use --mb-color-neutral-100. Removed in 3.0.0"
       },
       "100": {
         "$type": "color",
@@ -296,6 +297,19 @@
           "hex": "#eaf6ee"
         }
       },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.72549,
+            0.886275,
+            0.780392
+          ],
+          "alpha": 1,
+          "hex": "#b9e2c7"
+        }
+      },
       "200": {
         "$type": "color",
         "$value": {
@@ -389,6 +403,19 @@
           ],
           "alpha": 1,
           "hex": "#eaf1fb"
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.772549,
+            0.843137,
+            0.960784
+          ],
+          "alpha": 1,
+          "hex": "#c5d7f5"
         }
       },
       "200": {

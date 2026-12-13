@@ -1,8 +1,11 @@
 // Parity check: the generated CSS resolves exactly like a previous version of this package.
-// Usage: node scripts/parity.mjs <git ref>        e.g. v1.1.0 (reads <ref>:dist/css/tokens.css)
+// Usage: node scripts/parity.mjs <git ref>        e.g. v2.0.0 (reads <ref>:dist/css/tokens.css)
 //        node scripts/parity.mjs <path to a .css>  any reference file
+//        --expect=<name>[,<name>…]                 values that this release changes on purpose
 //
-// v1.1.0 is the reference: it had exact parity with the app's own tokens.css before the app moved to this package.
+// The reference is the previous release. v1.1.0 had exact parity with the app's own tokens.css before the app moved
+// to this package, so the chain goes back to the app. An expected name must differ (otherwise the check fails too),
+// and its before and after are printed for the CHANGELOG.
 // In Chromium, for every custom property in both files, it compares the value the browser resolves, in 3 modes:
 // default, reduced motion, and the Teal accent (#1F6F6B) applied the way the app does at runtime.
 // A name in the reference but not in the build is only allowed if the reference marked it deprecated.
@@ -12,7 +15,10 @@ import { readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 
-const ref = process.argv[2];
+const args = process.argv.slice(2);
+const ref = args.find((a) => !a.startsWith('--'));
+const expected = new Set(args.filter((a) => a.startsWith('--expect=')).flatMap((a) => a.slice(9).split(',')).filter(Boolean));
+const changed = new Set();
 if (!ref) { console.error('Usage: node scripts/parity.mjs <git ref | path to a .css>'); process.exit(2); }
 const refCss = existsSync(ref) ? await readFile(ref, 'utf8') : execFileSync('git', ['show', `${ref}:dist/css/tokens.css`], { encoding: 'utf8' });
 const genCss = await readFile('dist/css/tokens.css', 'utf8');
@@ -78,11 +84,15 @@ for (const [mode, cfg] of Object.entries(modes)) {
     checks++;
     const type = typeOf.get(name);
     const [a, b] = [results.ref[name], results.gen[name]];
-    if (normalize(type, a) !== normalize(type, b)) { problems++; console.log(`✗ [${mode}] ${name}: ${ref} ${a} · generated ${b}`); }
+    if (normalize(type, a) === normalize(type, b)) continue;
+    if (expected.has(name)) { changed.add(name); console.log(`~ [${mode}] ${name} (expected): ${ref} ${a} · generated ${b}`); }
+    else { problems++; console.log(`✗ [${mode}] ${name}: ${ref} ${a} · generated ${b}`); }
   }
 }
 await browser.close();
 
+const unchanged = [...expected].filter((n) => !changed.has(n));
+if (unchanged.length) { problems += unchanged.length; console.log(`✗ Expected to change but did not: ${unchanged.join(', ')}`); }
 const untyped = common.filter((n) => !typeOf.get(n));
 if (untyped.length) { problems += untyped.length; console.log(`✗ No token in this repo for: ${untyped.join(', ')}`); }
 const removedUnannounced = removed.filter((n) => !deprecated.has(n));
@@ -90,5 +100,6 @@ if (removedUnannounced.length) { problems += removedUnannounced.length; console.
 console.log(`Reference ${ref}: ${refNames.length} custom properties · ${checks} comparisons in ${Object.keys(modes).length} modes`);
 if (removed.length > removedUnannounced.length) console.log(`Removed (deprecated in ${ref}): ${removed.length - removedUnannounced.length}`);
 if (added.length) console.log(`Added: ${added.join(', ')}`);
-console.log(problems === 0 ? `✓ Exact parity with ${ref}` : `✗ ${problems} differences`);
+if (changed.size) console.log(`Changed on purpose: ${[...changed].join(', ')}`);
+console.log(problems === 0 ? `✓ ${changed.size ? 'Parity' : 'Exact parity'} with ${ref}${changed.size ? ', apart from the expected changes' : ''}` : `✗ ${problems} differences`);
 process.exit(problems === 0 ? 0 : 1);

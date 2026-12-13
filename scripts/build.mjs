@@ -106,7 +106,7 @@ StyleDictionary.registerFormat({
     for (const [tier, title] of Object.entries(sections)) {
       out.push(`  /* ───────── ${title} ───────── */`);
       for (const t of dictionary.allTokens.filter((x) => tierOf(x) === tier && inCss(x))) {
-        const note = t.original.$description;
+        const note = t.original.$deprecated ?? t.original.$description;
         out.push(`  ${cssName(t.path)}: ${cssValue(t)};${note ? ` /* ${note} */` : ''}`);
       }
       out.push('');
@@ -160,7 +160,7 @@ StyleDictionary.registerFormat({
     };
     for (const t of dictionary.allTokens) {
       const tier = tierOf(t);
-      if (!figmaType[t.$type] || ['breakpoint', 'letter-spacing', 'z'].includes(t.path[0])) continue;
+      if (!figmaType[t.$type] || ['breakpoint', 'letter-spacing', 'z'].includes(t.path[0]) || t.original.$deprecated) continue;
       const css = t.original.$extensions?.[EXT]?.css;
       collections[collectionOf[tier]].push({
         name: t.path.join('/'), type: figmaType[t.$type], ...valueOf(t), css: cssName(t.path),

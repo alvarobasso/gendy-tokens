@@ -18,7 +18,7 @@
       },
       "disabled": {
         "$type": "color",
-        "$value": "{color.neutral.75}"
+        "$value": "{color.neutral.100}"
       }
     },
     "border": {
@@ -189,6 +189,10 @@
           "$type": "color",
           "$value": "{color.green.50}"
         },
+        "border": {
+          "$type": "color",
+          "$value": "{color.green.100}"
+        },
         "fg": {
           "$type": "color",
           "$value": "{color.green.700}"
@@ -213,6 +217,10 @@
           "$type": "color",
           "$value": "{color.blue.50}"
         },
+        "border": {
+          "$type": "color",
+          "$value": "{color.blue.100}"
+        },
         "fg": {
           "$type": "color",
           "$value": "{color.blue.700}"
@@ -223,15 +231,24 @@
           "$type": "color",
           "$value": "{color.neutral.100}"
         },
+        "border": {
+          "$type": "color",
+          "$value": "{color.neutral.300}"
+        },
         "fg": {
           "$type": "color",
-          "$value": "{color.neutral.700}"
+          "$value": "{color.neutral.700}",
+          "$description": "Step 700, like the other status tones: darker than text.muted on purpose"
         }
       },
       "accent": {
         "bg": {
           "$type": "color",
           "$value": "{color.accent.soft}"
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.accent.border}"
         },
         "fg": {
           "$type": "color",

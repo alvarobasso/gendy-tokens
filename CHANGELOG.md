@@ -2,6 +2,25 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.1.0] · 2026-12-13
+
+First release with design decisions (step 8 of the refactor). One value changes on purpose; everything else keeps exact parity with 2.0.0 (450 comparisons in 3 modes).
+
+### Changed
+- **`color.surface.disabled`** now points to `color.neutral.100` (`#f2efec`), the same as `color.surface.muted`. Before: `color.neutral.75` (`#f7f4f1`), which was almost the page background (ΔE 0.6 against `neutral.50`). Closed days in the day picker and taken time slots now read as disabled at a glance.
+
+### Added
+- **A border for every status tone:** `color.status.success.border`, `info.border`, `neutral.border` and `accent.border`, so the 6 tones have the same shape (`bg`, `border`, `fg`). No component uses them yet.
+- `color.green.100` (`#b9e2c7`) and `color.blue.100` (`#c5d7f5`), the sources of the success and info borders. `green.200` and `blue.200` were much stronger than `amber.200` and `red.200`; with the new steps, the 5 borders have a similar contrast against their background (1.24 to 1.34:1). The neutral border uses `neutral.300`, and the accent border reuses `color.accent.border`.
+- `npm run parity` accepts `--expect=<name>` for values a release changes on purpose: they must differ, and their before and after are printed.
+- Token descriptions in the CSS also show `$deprecated` notes.
+
+### Deprecated
+- `color.neutral.75`. Nothing uses it any more. Use `color.neutral.100`. Removed in 3.0.0. It is left out of the Figma output.
+
+### Kept on purpose
+- `color.status.neutral.fg` stays at `neutral.700`, even though it is close to `neutral.600` (`text.muted`): every status tone uses its 700 step for text. Now documented in its description.
+
 ## [2.0.0] · 2026-12-12
 
 No visual change: exact parity with 1.1.0 for every name that remains (450 comparisons in 3 modes). The app had already moved all its uses to the new names.
