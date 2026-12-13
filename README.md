@@ -92,3 +92,7 @@ The names from before the current naming (for example `--mb-tone-warning`) were 
 - **patch:** descriptions, docs or build changes with identical output.
 
 See [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+[MIT](LICENSE) for the tokens, scripts and generated files. The license does not cover the Gendy name or logo.

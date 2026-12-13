@@ -2,6 +2,11 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- MIT license (`LICENSE`, and `license` in `package.json`).
+
 ## [2.1.0] · 2026-12-13
 
 First release with design decisions (step 8 of the refactor). One value changes on purpose; everything else keeps exact parity with 2.0.0 (450 comparisons in 3 modes).

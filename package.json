@@ -3,6 +3,7 @@
   "version": "2.1.0",
   "description": "Gendy design tokens in the W3C DTCG 2025.10 format: single source for the app (CSS), JavaScript and Figma.",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22"
