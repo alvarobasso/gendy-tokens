@@ -2,10 +2,16 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
-## [Unreleased]
+## [2.2.0] · 2026-12-14
+
+No visual change: the CSS output is the same as in 2.1.0.
 
 ### Added
+- **Text styles in the Figma output name their font family variable:** `variables.fontFamily` (`font/family/display` or `font/family/body`), next to `fontSize`, `lineHeight` and `fontWeight`. The Figma plugin binds it, so a text style no longer has the family typed in by hand.
 - MIT license (`LICENSE`, and `license` in `package.json`).
+
+### Changed
+- `npm run parity` compares with `v2.1.0`.
 
 ## [2.1.0] · 2026-12-13
 

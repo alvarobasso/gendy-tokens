@@ -178,7 +178,7 @@ StyleDictionary.registerFormat({
         fontSize: toPx(ref(v.fontSize).original.$value),
         lineHeight: { unit: 'PIXELS', value: toPx(ref(ext.lineHeightToken).original.$value) },
         letterSpacing: { unit: 'PERCENT', value: ext.letterSpacingToken ? ref(ext.letterSpacingToken).original.$value * 100 : 0 },
-        variables: { fontSize: v.fontSize.slice(1, -1).replace(/\./g, '/'), lineHeight: ext.lineHeightToken.slice(1, -1).replace(/\./g, '/'), fontWeight: v.fontWeight.slice(1, -1).replace(/\./g, '/') },
+        variables: { fontFamily: v.fontFamily.slice(1, -1).replace(/\./g, '/'), fontSize: v.fontSize.slice(1, -1).replace(/\./g, '/'), lineHeight: ext.lineHeightToken.slice(1, -1).replace(/\./g, '/'), fontWeight: v.fontWeight.slice(1, -1).replace(/\./g, '/') },
       };
     });
     const effectStyles = dictionary.allTokens.filter((t) => t.$type === 'shadow').map((t) => ({
