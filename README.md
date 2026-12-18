@@ -62,11 +62,11 @@ DTCG describes token values; it has no CSS functions. What the app needs and the
 npm install
 npm run build       # generate dist/ (and check computed colors)
 npm run build:fix   # rewrite out-of-sync computed colors, then build
-npm run parity      # compare with the previous version (v2.1.0)
+npm run parity      # compare with the previous version (v2.2.0)
 npm run check       # build + parity
 ```
 
-**Parity** (`scripts/parity.mjs`) loads a reference version and the generated CSS in Chromium, and compares the value the **browser resolves** for every custom property they share. It runs in three modes: default, reduced motion, and the Teal accent applied at runtime. A name missing from the build is only allowed if the reference marked it deprecated. The reference is the previous release, read from git (today `v2.1.0`). The chain goes back to `v1.1.0`, which matched the app's own `tokens.css` exactly before the app moved to this package. Quoted and unquoted font names count as the same font. Needs a browser: `npx playwright install chromium`.
+**Parity** (`scripts/parity.mjs`) loads a reference version and the generated CSS in Chromium, and compares the value the **browser resolves** for every custom property they share. It runs in three modes: default, reduced motion, and the Teal accent applied at runtime. A name missing from the build is only allowed if the reference marked it deprecated. The reference is the previous release, read from git (today `v2.2.0`). The chain goes back to `v1.1.0`, which matched the app's own `tokens.css` exactly before the app moved to this package. Quoted and unquoted font names count as the same font. Needs a browser: `npx playwright install chromium`.
 
 Before a release that should not change how things look, run `npm run check`. A release that does change values names them with `--expect=<name>,…`: they must differ, any other difference still fails, and the before and after go to the CHANGELOG.
 

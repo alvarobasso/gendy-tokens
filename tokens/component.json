@@ -84,11 +84,8 @@
     },
     "bar-gap": {
       "$type": "dimension",
-      "$value": {
-        "value": 0.75,
-        "unit": "rem"
-      },
-      "$description": "In CSS it depends on the iPhone safe area; in Figma it is space-3 (12 px)",
+      "$value": "{space.3}",
+      "$description": "In CSS it depends on the iPhone safe area; in Figma it is an alias of space.3",
       "$extensions": {
         "app.gendy": {
           "css": "max({space.3}, calc(env(safe-area-inset-bottom, 0px) - {space.3}))"

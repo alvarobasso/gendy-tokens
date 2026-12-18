@@ -2,6 +2,14 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.3.0] · 2026-12-18
+
+No visual change: exact parity with 2.2.0 (468 comparisons in 3 modes).
+
+### Changed
+- **`app-nav.bar-gap` is an alias of `space.3`** in the token (`"$value": "{space.3}"`), so the Figma output makes it a real alias of `space/3` instead of a typed 12. The CSS keeps its expression with the iPhone safe area (`max(…, calc(env(safe-area-inset-bottom, 0px) - …))`).
+- `npm run parity` compares with `v2.2.0`.
+
 ## [2.2.0] · 2026-12-14
 
 No visual change: the CSS output is the same as in 2.1.0.
