@@ -92,5 +92,25 @@
         }
       }
     }
+  },
+  "badge": {
+    "height": {
+      "md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.75,
+          "unit": "rem"
+        },
+        "$description": "28 px"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.5,
+          "unit": "rem"
+        },
+        "$description": "24 px · size=\"sm\""
+      }
+    }
   }
 }

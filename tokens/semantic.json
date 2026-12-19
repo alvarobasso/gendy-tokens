@@ -676,6 +676,14 @@
       },
       "$description": "4 px"
     },
+    "1-5": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.375,
+        "unit": "rem"
+      },
+      "$description": "6 px · off the 4 px scale on purpose: between an icon and its text in small pieces (badges, alerts, fields)"
+    },
     "2": {
       "$type": "dimension",
       "$value": {
@@ -683,6 +691,14 @@
         "unit": "rem"
       },
       "$description": "8 px"
+    },
+    "2-5": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.625,
+        "unit": "rem"
+      },
+      "$description": "10 px · off the 4 px scale on purpose: the side padding of small pieces (small badges, the day picker)"
     },
     "3": {
       "$type": "dimension",
@@ -1189,6 +1205,25 @@
         "app.gendy": {
           "cssClass": ".mb-text-label",
           "lineHeightToken": "{line-height.label}",
+          "letterSpacingToken": "{letter-spacing.wide}"
+        }
+      }
+    },
+    "label-sm": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.caption}",
+        "fontWeight": "{font.weight.semibold}",
+        "letterSpacing": {
+          "value": 0.24,
+          "unit": "px"
+        },
+        "lineHeight": 1.3333
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-label-sm",
+          "lineHeightToken": "{line-height.caption}",
           "letterSpacingToken": "{letter-spacing.wide}"
         }
       }

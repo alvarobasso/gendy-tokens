@@ -2,6 +2,18 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.5.0] · 2026-12-19
+
+No visual change: exact parity with 2.4.0 (501 comparisons in 3 modes); 4 tokens and 1 text style added, for the Badge component.
+
+### Added
+- **`space.1-5` (6 px) and `space.2-5` (10 px)**, off the 4 px scale on purpose (decision D6: an in-between step for a value that repeats). 6 px is the gap between an icon and its text in badges, alerts and fields; 10 px is the side padding of small pieces.
+- **`typography.label-sm`**: like `label` (semibold, letter spacing `wide`), at the caption size (12/16). Class `.mb-text-label-sm` in the app. The small badge uses it.
+- **`badge.height.md` (28 px) and `badge.height.sm` (24 px)**, component tokens.
+
+### Changed
+- `npm run parity` compares with `v2.4.0`.
+
 ## [2.4.0] · 2026-12-18
 
 No visual change: exact parity with 2.3.0 (468 comparisons in 3 modes); 11 tokens added.
