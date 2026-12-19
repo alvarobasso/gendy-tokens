@@ -1208,6 +1208,24 @@
         }
       }
     },
+    "body-sm-strong": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.body-sm}",
+        "fontWeight": "{font.weight.semibold}",
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.4286
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-body-sm-strong",
+          "lineHeightToken": "{line-height.body-sm}"
+        }
+      }
+    },
     "label": {
       "$value": {
         "fontFamily": "{font.family.body}",

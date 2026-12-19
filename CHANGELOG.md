@@ -2,6 +2,17 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.7.0] · 2026-12-19
+
+No visual change: exact parity with 2.6.0 (516 comparisons in 3 modes); 1 token and 1 text style added, for the Button component.
+
+### Added
+- **`typography.body-sm-strong`**: `body-sm` (14/20) in semibold. Class `.mb-text-body-sm-strong` in the app. The label of the small button uses it; the label of the medium one uses `body-strong`.
+- **`button.disabled.bg`**, component token, an alias of `color.border.default`: the background of a disabled button. It has its own name so a background does not take a border token.
+
+### Changed
+- `npm run parity` compares with `v2.6.0`.
+
 ## [2.6.0] · 2026-12-19
 
 No visual change: exact parity with 2.5.0 (513 comparisons in 3 modes); 1 token and 1 text style added, for the Empty state component.

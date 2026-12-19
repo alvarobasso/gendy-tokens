@@ -122,5 +122,14 @@
       },
       "$description": "352 px · the longest line of the description"
     }
+  },
+  "button": {
+    "disabled": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.border.default}",
+        "$description": "Background of a disabled button: the color of the default border, darker than a disabled surface so the button still reads as a button"
+      }
+    }
   }
 }

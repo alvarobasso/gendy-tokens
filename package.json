@@ -1,6 +1,6 @@
 {
   "name": "gendy-tokens",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "description": "Gendy design tokens in the W3C DTCG 2025.10 format: single source for the app (CSS), JavaScript and Figma.",
   "private": true,
   "license": "MIT",
@@ -24,7 +24,7 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "parity": "node scripts/parity.mjs v2.5.0",
+    "parity": "node scripts/parity.mjs v2.6.0",
     "check": "npm run build && npm run parity",
     "build:fix": "node scripts/build.mjs --fix"
   },
