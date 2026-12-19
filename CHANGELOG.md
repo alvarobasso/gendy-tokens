@@ -2,6 +2,17 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.6.0] · 2026-12-19
+
+No visual change: exact parity with 2.5.0 (513 comparisons in 3 modes); 1 token and 1 text style added, for the Empty state component.
+
+### Added
+- **`typography.body-strong`**: `body` (16/24) in semibold. Class `.mb-text-body-strong` in the app. The title of the empty state uses it, and so does other text that the components set in body size and semibold.
+- **`empty-state.text-max`** (352 px), component token: the longest line of the empty state's description.
+
+### Changed
+- `npm run parity` compares with `v2.5.0`.
+
 ## [2.5.0] · 2026-12-19
 
 No visual change: exact parity with 2.4.0 (501 comparisons in 3 modes); 4 tokens and 1 text style added, for the Badge component.

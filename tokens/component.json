@@ -112,5 +112,15 @@
         "$description": "24 px · size=\"sm\""
       }
     }
+  },
+  "empty-state": {
+    "text-max": {
+      "$type": "dimension",
+      "$value": {
+        "value": 22,
+        "unit": "rem"
+      },
+      "$description": "352 px · the longest line of the description"
+    }
   }
 }
