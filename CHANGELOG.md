@@ -2,6 +2,17 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.4.0] · 2026-12-18
+
+No visual change: exact parity with 2.3.0 (468 comparisons in 3 modes); 11 tokens added.
+
+### Added
+- **`size.icon.xs` … `4xl`** (14, 16, 18, 20, 22, 24, 32 and 36 px): the sizes the app gives `mb-icon`, so the Icon component in Figma binds each size variant to a token. `lg` (20) is the default of `mb-icon`.
+- **`stroke.icon.light`, `regular` and `bold`** (1.6, 2 and 2.4): the stroke width of the icons, measured on their 24 × 24 grid like SVG `stroke-width`. On screen it scales with the icon (size × stroke ÷ 24 px), which the Figma plugin computes for each size. Today the app also uses 2.2 and 2.6; moving them to these three is a separate, visual step in the app.
+
+### Changed
+- `npm run parity` compares with `v2.3.0`.
+
 ## [2.3.0] · 2026-12-18
 
 No visual change: exact parity with 2.2.0 (468 comparisons in 3 modes).

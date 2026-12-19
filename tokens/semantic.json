@@ -767,6 +767,26 @@
       }
     }
   },
+  "stroke": {
+    "icon": {
+      "$description": "Stroke width of the icons, measured on their 24 × 24 grid (SVG stroke-width). On screen it scales with the icon: size × stroke ÷ 24 px (regular at 16 px is 1.33 px).",
+      "light": {
+        "$type": "number",
+        "$value": 1.6,
+        "$description": "Large, quiet icons: empty states"
+      },
+      "regular": {
+        "$type": "number",
+        "$value": 2,
+        "$description": "The default stroke"
+      },
+      "bold": {
+        "$type": "number",
+        "$value": 2.4,
+        "$description": "Icons that must read at a glance: checks, badges, steppers, the active tab, the loading spinner"
+      }
+    }
+  },
   "size": {
     "touch-target": {
       "$type": "dimension",
@@ -783,6 +803,72 @@
         "unit": "rem"
       },
       "$description": "48 px"
+    },
+    "icon": {
+      "xs": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0.875,
+          "unit": "rem"
+        },
+        "$description": "14 px · icons in badges and appointment details"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.0,
+          "unit": "rem"
+        },
+        "$description": "16 px · icons next to small text: fields, choices, compact alerts, time blocks"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.125,
+          "unit": "rem"
+        },
+        "$description": "18 px · icons in toasts, segmented controls, the day picker and the loading button"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.25,
+          "unit": "rem"
+        },
+        "$description": "20 px · the default icon (mb-icon): buttons, fields, list items, alerts"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.375,
+          "unit": "rem"
+        },
+        "$description": "22 px · the bottom bar, swipe actions and the small icon tile"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.5,
+          "unit": "rem"
+        },
+        "$description": "24 px · the icon's own grid: the bottom bar and the file picker"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2.0,
+          "unit": "rem"
+        },
+        "$description": "32 px · the large icon tile"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2.25,
+          "unit": "rem"
+        },
+        "$description": "36 px · empty states"
+      }
     }
   },
   "layout": {
