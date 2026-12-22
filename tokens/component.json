@@ -131,5 +131,297 @@
         "$description": "Background of a disabled button: the color of the default border, darker than a disabled surface so the button still reads as a button"
       }
     }
+  },
+  "avatar": {
+    "size": {
+      "md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2.75,
+          "unit": "rem"
+        },
+        "$description": "44 px · in lists and headers"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 3.5,
+          "unit": "rem"
+        },
+        "$description": "56 px · the person or the business a screen is about"
+      }
+    },
+    "palette": {
+      "pink": {
+        "bg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.964706,
+              0.890196,
+              0.917647
+            ],
+            "alpha": 1,
+            "hex": "#f6e3ea"
+          }
+        },
+        "fg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.541176,
+              0.227451,
+              0.356863
+            ],
+            "alpha": 1,
+            "hex": "#8a3a5b"
+          }
+        }
+      },
+      "green": {
+        "bg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.890196,
+              0.941176,
+              0.901961
+            ],
+            "alpha": 1,
+            "hex": "#e3f0e6"
+          }
+        },
+        "fg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.184314,
+              0.419608,
+              0.227451
+            ],
+            "alpha": 1,
+            "hex": "#2f6b3a"
+          }
+        }
+      },
+      "amber": {
+        "bg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.960784,
+              0.921569,
+              0.866667
+            ],
+            "alpha": 1,
+            "hex": "#f5ebdd"
+          }
+        },
+        "fg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.521569,
+              0.329412,
+              0.094118
+            ],
+            "alpha": 1,
+            "hex": "#855418"
+          }
+        }
+      },
+      "blue": {
+        "bg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.886275,
+              0.933333,
+              0.964706
+            ],
+            "alpha": 1,
+            "hex": "#e2eef6"
+          }
+        },
+        "fg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.176471,
+              0.372549,
+              0.52549
+            ],
+            "alpha": 1,
+            "hex": "#2d5f86"
+          }
+        }
+      },
+      "violet": {
+        "bg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.92549,
+              0.901961,
+              0.964706
+            ],
+            "alpha": 1,
+            "hex": "#ece6f6"
+          }
+        },
+        "fg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.356863,
+              0.278431,
+              0.568627
+            ],
+            "alpha": 1,
+            "hex": "#5b4791"
+          }
+        }
+      },
+      "orange": {
+        "bg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.984314,
+              0.901961,
+              0.870588
+            ],
+            "alpha": 1,
+            "hex": "#fbe6de"
+          }
+        },
+        "fg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.603922,
+              0.290196,
+              0.180392
+            ],
+            "alpha": 1,
+            "hex": "#9a4a2e"
+          }
+        }
+      },
+      "teal": {
+        "bg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.878431,
+              0.945098,
+              0.937255
+            ],
+            "alpha": 1,
+            "hex": "#e0f1ef"
+          }
+        },
+        "fg": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.121569,
+              0.415686,
+              0.384314
+            ],
+            "alpha": 1,
+            "hex": "#1f6a62"
+          }
+        }
+      }
+    }
+  },
+  "logo": {
+    "height": {
+      "sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.5,
+          "unit": "rem"
+        },
+        "$description": "24 px · top bars"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.875,
+          "unit": "rem"
+        },
+        "$description": "30 px · the default"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2.75,
+          "unit": "rem"
+        },
+        "$description": "44 px"
+      }
+    }
+  },
+  "skeleton": {
+    "height": {
+      "text": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1,
+          "unit": "rem"
+        },
+        "$description": "16 px · a line of text"
+      },
+      "title": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.75,
+          "unit": "rem"
+        },
+        "$description": "28 px · a title"
+      },
+      "card": {
+        "$type": "dimension",
+        "$value": {
+          "value": 5,
+          "unit": "rem"
+        },
+        "$description": "80 px · a card of a list"
+      },
+      "panel": {
+        "$type": "dimension",
+        "$value": {
+          "value": 10,
+          "unit": "rem"
+        },
+        "$description": "160 px · a large card"
+      }
+    },
+    "width": {
+      "badge": {
+        "$type": "dimension",
+        "$value": {
+          "value": 8.75,
+          "unit": "rem"
+        },
+        "$description": "140 px · a status badge"
+      }
+    }
   }
 }

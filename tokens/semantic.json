@@ -67,6 +67,11 @@
         "$type": "color",
         "$value": "{color.plum.600}"
       },
+      "on": {
+        "$type": "color",
+        "$value": "{color.neutral.0}",
+        "$description": "Text and drawings on color.brand.default: the g of the logo"
+      },
       "strong": {
         "$type": "color",
         "$value": {
@@ -1118,6 +1123,24 @@
         }
       }
     },
+    "title-display": {
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": "{font.size.title}",
+        "fontWeight": "{font.weight.semibold}",
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.4
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-title-display",
+          "lineHeightToken": "{line-height.title}"
+        }
+      }
+    },
     "subtitle": {
       "$value": {
         "fontFamily": "{font.family.body}",
@@ -1186,6 +1209,24 @@
       "$extensions": {
         "app.gendy": {
           "cssClass": ".mb-text-body-strong",
+          "lineHeightToken": "{line-height.body}"
+        }
+      }
+    },
+    "body-bold": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.body}",
+        "fontWeight": "{font.weight.bold}",
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-body-bold",
           "lineHeightToken": "{line-height.body}"
         }
       }

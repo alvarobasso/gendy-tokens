@@ -2,6 +2,19 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.8.0] · 2026-12-22
+
+No visual change: exact parity with 2.7.0; tokens for the first batch of components (avatar, back link, card, section, icon tile, logo, progress steps, appointment time and skeleton).
+
+### Added
+- **`typography.body-bold`** (16/24 bold): the title of a card. Class `.mb-text-body-bold` in the app.
+- **`typography.title-display`** (Outfit 20/28 semibold): the date of an appointment and the name of the business. Class `.mb-text-title-display` in the app.
+- **`color.brand.on`**: what is drawn on `color.brand.default` (the g of the logo).
+- Component tokens: **`avatar.size.md|lg`**, **`avatar.palette.*`** (7 pairs of `bg` and `fg`), **`logo.height.sm|md|lg`**, **`skeleton.height.text|title|card|panel`** and **`skeleton.width.badge`**. They were written by hand in the app.
+
+### Changed
+- `npm run parity` compares with `v2.7.0`.
+
 ## [2.7.0] · 2026-12-19
 
 No visual change: exact parity with 2.6.0 (516 comparisons in 3 modes); 1 token and 1 text style added, for the Button component.
