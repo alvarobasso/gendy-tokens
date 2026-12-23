@@ -2,6 +2,19 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.10.0] · 2026-12-23
+
+No visual change: exact parity with 2.9.0; tokens for the third batch of components (page header, list item, detail list, alert, toast, sheet, dialog, page actions and app nav).
+
+### Added
+- **`shadow.glass`**: the bottom bar. The first shadow list with an inset one; in Figma its style also has the blur of what is behind (`$extensions["app.gendy"].backdropBlurToken`), at twice the CSS value.
+- **`typography.body-sm-bold`** (14/20 bold): the title of an alert, the action of a toast.
+- **`color.alpha.light-70`**, **`opacity.muted`** (0.8) and **`layout.bar-max`** (448 px).
+- Component tokens: **`app-nav.bar.bg|border|blur`**, **`app-nav.badge`**, **`app-nav.action`**, **`alert.icon-offset`** and **`list-item.min-height`**.
+
+### Changed
+- `npm run parity` compares with `v2.9.0`.
+
 ## [2.9.0] · 2026-12-22
 
 No visual change: exact parity with 2.8.0; tokens for the second batch of components (field, checkbox, switch, segmented control, choice group and quantity stepper).

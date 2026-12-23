@@ -99,6 +99,41 @@
           "css": "max({space.3}, calc(env(safe-area-inset-bottom, 0px) - {space.3}))"
         }
       }
+    },
+    "bar": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.alpha.light-70}",
+        "$description": "What is behind shows through, blurred"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.alpha.light-70}"
+      },
+      "blur": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$description": "backdrop-filter: blur(). Figma measures a blur at twice the CSS value: the shadow/glass style has 40"
+      }
+    },
+    "badge": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.125,
+        "unit": "rem"
+      },
+      "$description": "18 px · the counter over an icon"
+    },
+    "action": {
+      "$type": "dimension",
+      "$value": {
+        "value": 3.25,
+        "unit": "rem"
+      },
+      "$description": "52 px · the round button in the middle of the bar"
     }
   },
   "badge": {
@@ -514,6 +549,26 @@
         "unit": "rem"
       },
       "$description": "24 px · the shortest width of the number, so the buttons do not move from 9 to 10"
+    }
+  },
+  "alert": {
+    "icon-offset": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1,
+        "unit": "px"
+      },
+      "$description": "The icon sits 1 px lower than the first line, at the height of its capitals"
+    }
+  },
+  "list-item": {
+    "min-height": {
+      "$type": "dimension",
+      "$value": {
+        "value": 4,
+        "unit": "rem"
+      },
+      "$description": "64 px · a row with a single line"
     }
   }
 }

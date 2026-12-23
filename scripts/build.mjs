@@ -42,7 +42,7 @@ const cssDim = (d) => (isRef(d) ? refToVar(d) : d.value === 0 ? '0' : `${d.value
 // Every family name is quoted except the CSS generic families, as in the app's original CSS.
 const GENERIC = /^(serif|sans-serif|monospace|cursive|fantasy|system-ui|ui-[a-z-]+|emoji|math|fangsong)$/;
 const cssFamily = (list) => list.map((f) => (GENERIC.test(f) ? f : `'${f}'`)).join(', ');
-const cssShadow = (v) => (Array.isArray(v) ? v : [v]).map((l) => `${[l.offsetX, l.offsetY, l.blur, l.spread].map(cssDim).join(' ')} ${cssColor(l.color)}`).join(', ');
+const cssShadow = (v) => (Array.isArray(v) ? v : [v]).map((l) => `${l.inset ? 'inset ' : ''}${[l.offsetX, l.offsetY, l.blur, l.spread].map(cssDim).join(' ')} ${cssColor(l.color)}`).join(', ');
 
 function cssValue(token) {
   const o = token.original;
@@ -146,6 +146,9 @@ StyleDictionary.registerFormat({
   format: ({ dictionary }) => {
     const byPath = new Map(dictionary.allTokens.map((t) => [t.path.join('.'), t]));
     const hexOf = (t) => (isRef(t.original.$value) ? hexOf(byPath.get(t.original.$value.slice(1, -1))) : t.original.$value.hex ?? toHex(t.original.$value.components));
+    const alphaOf = (t) => (isRef(t.original.$value) ? alphaOf(byPath.get(t.original.$value.slice(1, -1))) : t.original.$value.alpha ?? 1);
+    // A glass surface: CSS blurs what is behind with backdrop-filter, Figma with an effect of the same style, at twice the value
+    const backdropBlur = (t) => { const ref = t.original.$extensions?.[EXT]?.backdropBlurToken; return ref ? [{ type: 'BACKGROUND_BLUR', radius: toPx(byPath.get(ref.slice(1, -1)).original.$value) * 2 }] : []; };
     const collectionOf = { primitive: 'Primitives', semantic: 'Semantic', component: 'Component' };
     const collections = { Primitives: [], Semantic: [], Component: [] };
     const valueOf = (t) => {
@@ -186,11 +189,11 @@ StyleDictionary.registerFormat({
       effects: (Array.isArray(t.original.$value) ? t.original.$value : [t.original.$value]).map((l) => {
         const c = isRef(l.color) ? byPath.get(l.color.slice(1, -1)) : null;
         return {
-          type: 'DROP_SHADOW', color: c ? figmaColor(hexOf(c)) : figmaColor(l.color.hex, l.color.alpha),
+          type: l.inset ? 'INNER_SHADOW' : 'DROP_SHADOW', color: c ? figmaColor(hexOf(c), alphaOf(c)) : figmaColor(l.color.hex, l.color.alpha),
           offset: { x: toPx(l.offsetX), y: toPx(l.offsetY) }, radius: toPx(l.blur), spread: toPx(l.spread),
           ...(c && { colorVariable: c.path.join('/') }),
         };
-      }),
+      }).concat(backdropBlur(t)),
     }));
     return JSON.stringify({ $comment: HEADER, version: pkg.version, collections, textStyles, effectStyles }, null, 2) + '\n';
   },

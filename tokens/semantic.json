@@ -491,6 +491,93 @@
           "unit": "px"
         }
       }
+    },
+    "glass": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.168627,
+              0.145098,
+              0.133333
+            ],
+            "alpha": 0.16,
+            "hex": "#2b2522"
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 8,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 28,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.168627,
+              0.145098,
+              0.133333
+            ],
+            "alpha": 0.08,
+            "hex": "#2b2522"
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 3,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": "{color.alpha.light-70}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          },
+          "inset": true
+        }
+      ],
+      "$description": "The bottom bar: glass over the content. In Figma the style also blurs what is behind (app-nav.bar.blur)",
+      "$extensions": {
+        "app.gendy": {
+          "backdropBlurToken": "{app-nav.bar.blur}"
+        }
+      }
     }
   },
   "font": {
@@ -940,6 +1027,14 @@
         "unit": "rem"
       },
       "$description": "List pane in list-detail views (desktop)"
+    },
+    "bar-max": {
+      "$type": "dimension",
+      "$value": {
+        "value": 28,
+        "unit": "rem"
+      },
+      "$description": "448 px · what floats at the bottom of the screen (toasts, the bottom bar) gets no wider"
     }
   },
   "radius": {
@@ -996,6 +1091,11 @@
       "$type": "number",
       "$value": 0.5,
       "$description": "A control that cannot be used and is drawn in the color of the accent: the switch"
+    },
+    "muted": {
+      "$type": "number",
+      "$value": 0.8,
+      "$description": "An icon that must not compete with the action next to it (the × of a toast)"
     }
   },
   "duration": {
@@ -1294,6 +1394,24 @@
       "$extensions": {
         "app.gendy": {
           "cssClass": ".mb-text-body-sm-strong",
+          "lineHeightToken": "{line-height.body-sm}"
+        }
+      }
+    },
+    "body-sm-bold": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.body-sm}",
+        "fontWeight": "{font.weight.bold}",
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.4286
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-body-sm-bold",
           "lineHeightToken": "{line-height.body-sm}"
         }
       }
