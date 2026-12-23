@@ -2,6 +2,20 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.9.0] · 2026-12-22
+
+No visual change: exact parity with 2.8.0; tokens for the second batch of components (field, checkbox, switch, segmented control, choice group and quantity stepper).
+
+### Added
+- **`space.0-5`** (2 px) and **`space.3-5`** (14 px). Both were written by hand in the app.
+- **`radius.xs`** (4 px): the checkbox.
+- **`opacity.disabled`** (0.5): the switch.
+- **`typography.hint-medium`** (13/18 medium): the error of a field. **`typography.caption-bold`** (12/16 bold): counters.
+- Component tokens: **`field.height-multiline`**, **`checkbox.size`**, **`switch.track.width|height`**, **`switch.thumb`**, **`segmented-control.count`**, **`choice.card-height`**, **`choice.check`**, **`quantity-stepper.button`** and **`quantity-stepper.value-width`**.
+
+### Changed
+- `npm run parity` compares with `v2.8.0`.
+
 ## [2.8.0] · 2026-12-22
 
 No visual change: exact parity with 2.7.0; tokens for the first batch of components (avatar, back link, card, section, icon tile, logo, progress steps, appointment time and skeleton).

@@ -768,6 +768,22 @@
         "unit": "rem"
       },
       "$description": "64 px"
+    },
+    "0-5": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.125,
+        "unit": "rem"
+      },
+      "$description": "2 px · off the 4 px scale on purpose: between a title and the line that belongs to it"
+    },
+    "3-5": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.875,
+        "unit": "rem"
+      },
+      "$description": "14 px · off the 4 px scale on purpose: the side padding of a field"
     }
   },
   "border": {
@@ -927,6 +943,14 @@
     }
   },
   "radius": {
+    "xs": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.25,
+        "unit": "rem"
+      },
+      "$description": "Checkboxes"
+    },
     "sm": {
       "$type": "dimension",
       "$value": {
@@ -965,6 +989,13 @@
         "value": 999,
         "unit": "px"
       }
+    }
+  },
+  "opacity": {
+    "disabled": {
+      "$type": "number",
+      "$value": 0.5,
+      "$description": "A control that cannot be used and is drawn in the color of the accent: the switch"
     }
   },
   "duration": {
@@ -1323,6 +1354,24 @@
         }
       }
     },
+    "hint-medium": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.label}",
+        "fontWeight": "{font.weight.medium}",
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.3846
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-hint-medium",
+          "lineHeightToken": "{line-height.hint}"
+        }
+      }
+    },
     "caption": {
       "$value": {
         "fontFamily": "{font.family.body}",
@@ -1337,6 +1386,24 @@
       "$extensions": {
         "app.gendy": {
           "cssClass": ".mb-text-caption",
+          "lineHeightToken": "{line-height.caption}"
+        }
+      }
+    },
+    "caption-bold": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.caption}",
+        "fontWeight": "{font.weight.bold}",
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.3333
+      },
+      "$extensions": {
+        "app.gendy": {
+          "cssClass": ".mb-text-caption-bold",
           "lineHeightToken": "{line-height.caption}"
         }
       }

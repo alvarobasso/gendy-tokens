@@ -37,6 +37,14 @@
         "unit": "rem"
       },
       "$description": "Short fields: times, amounts"
+    },
+    "height-multiline": {
+      "$type": "dimension",
+      "$value": {
+        "value": 6,
+        "unit": "rem"
+      },
+      "$description": "96 px · the shortest text area: three lines"
     }
   },
   "icon-tile": {
@@ -422,6 +430,90 @@
         },
         "$description": "140 px · a status badge"
       }
+    }
+  },
+  "checkbox": {
+    "size": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.25,
+        "unit": "rem"
+      },
+      "$description": "20 px · the box"
+    }
+  },
+  "switch": {
+    "track": {
+      "width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 3.25,
+          "unit": "rem"
+        },
+        "$description": "52 px · the track"
+      },
+      "height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2,
+          "unit": "rem"
+        },
+        "$description": "32 px · the track"
+      }
+    },
+    "thumb": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      },
+      "$description": "24 px · the circle that moves"
+    }
+  },
+  "segmented-control": {
+    "count": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.25,
+        "unit": "rem"
+      },
+      "$description": "20 px · the counter of an option"
+    }
+  },
+  "choice": {
+    "card-height": {
+      "$type": "dimension",
+      "$value": {
+        "value": 3.5,
+        "unit": "rem"
+      },
+      "$description": "56 px · the shortest option card"
+    },
+    "check": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      },
+      "$description": "24 px · the circle that shows if an option card is chosen"
+    }
+  },
+  "quantity-stepper": {
+    "button": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "rem"
+      },
+      "$description": "32 px · the circle you see: the area you touch is 44"
+    },
+    "value-width": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      },
+      "$description": "24 px · the shortest width of the number, so the buttons do not move from 9 to 10"
     }
   }
 }
