@@ -2,6 +2,17 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.11.0] · 2026-12-25
+
+No visual change: exact parity with 2.10.0; tokens for the first pair of the fourth batch of components (service card and summary bar).
+
+### Added
+- **`typography.body-sm-medium`** (14/20 medium): the duration and the price of a service. Class `.mb-text-body-sm-medium` in the app.
+- **`counter.size`** (24 px): how many services were chosen, on a category and on the summary bar.
+
+### Changed
+- `npm run parity` compares with `v2.10.0`.
+
 ## [2.10.0] · 2026-12-23
 
 No visual change: exact parity with 2.9.0; tokens for the third batch of components (page header, list item, detail list, alert, toast, sheet, dialog, page actions and app nav).

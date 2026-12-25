@@ -570,5 +570,15 @@
       },
       "$description": "64 px · a row with a single line"
     }
+  },
+  "counter": {
+    "size": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      },
+      "$description": "24 px · how many services were chosen: on a category and on the summary bar"
+    }
   }
 }
