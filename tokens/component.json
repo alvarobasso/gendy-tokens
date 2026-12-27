@@ -580,5 +580,42 @@
       },
       "$description": "24 px · how many services were chosen: on a category and on the summary bar"
     }
+  },
+  "appointment-card": {
+    "stub": {
+      "$type": "dimension",
+      "$value": {
+        "value": 7.75,
+        "unit": "rem"
+      },
+      "$description": "124 px · the stub with the time and the status: fixed, so the dashed lines of a list are aligned. Every status fits in one line"
+    },
+    "height": {
+      "$description": "The height of the stub: the shortest a card can be",
+      "default": {
+        "$type": "dimension",
+        "$value": {
+          "value": 6.125,
+          "unit": "rem"
+        },
+        "$description": "98 px"
+      },
+      "date": {
+        "$type": "dimension",
+        "$value": {
+          "value": 7.125,
+          "unit": "rem"
+        },
+        "$description": "114 px · with the date over the time"
+      }
+    },
+    "notch": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.875,
+        "unit": "rem"
+      },
+      "$description": "14 px · the two notches of the ticket"
+    }
   }
 }

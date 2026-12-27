@@ -2,6 +2,17 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.12.0] · 2026-12-27
+
+No visual change: exact parity with 2.11.0; tokens for the third pair of the fourth batch of components (appointment card and time block).
+
+### Added
+- **`appointment-card.stub`** (124 px) and **`appointment-card.notch`** (14 px): the stub of the ticket and its two notches.
+- **`appointment-card.height.default`** (98 px) and **`date`** (114 px): the height of the stub, the shortest a card can be. In CSS it comes out by itself; Figma needs it, because there a layer that fills the height does not push its parent.
+
+### Changed
+- `npm run parity` compares with `v2.11.0`.
+
 ## [2.11.0] · 2026-12-25
 
 No visual change: exact parity with 2.10.0; tokens for the first pair of the fourth batch of components (service card and summary bar).
