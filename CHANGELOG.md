@@ -2,6 +2,17 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.13.0] · 2026-12-28
+
+No visual change: exact parity with 2.12.0; tokens for the fifth pair of the fourth batch of components (month calendar and file picker).
+
+### Added
+- **`file-picker.preview.wide`** (56 px) and **`square`** (80 px): the square with the image or the icon of the chosen file.
+- **`day-picker.day`** (56 px): the width of a day in the strip, written by hand until now.
+
+### Changed
+- `npm run parity` compares with `v2.12.0`.
+
 ## [2.12.0] · 2026-12-27
 
 No visual change: exact parity with 2.11.0; tokens for the third pair of the fourth batch of components (appointment card and time block).

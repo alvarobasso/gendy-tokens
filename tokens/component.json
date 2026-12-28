@@ -617,5 +617,36 @@
       },
       "$description": "14 px · the two notches of the ticket"
     }
+  },
+  "day-picker": {
+    "day": {
+      "$type": "dimension",
+      "$value": {
+        "value": 3.5,
+        "unit": "rem"
+      },
+      "$description": "56 px · the width of a day in the strip"
+    }
+  },
+  "file-picker": {
+    "preview": {
+      "$description": "The square with the image or the icon of the chosen file",
+      "wide": {
+        "$type": "dimension",
+        "$value": {
+          "value": 3.5,
+          "unit": "rem"
+        },
+        "$description": "56 px · a receipt"
+      },
+      "square": {
+        "$type": "dimension",
+        "$value": {
+          "value": 5,
+          "unit": "rem"
+        },
+        "$description": "80 px · a logo: larger, to see it whole"
+      }
+    }
   }
 }
