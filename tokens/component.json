@@ -648,5 +648,15 @@
         "$description": "80 px · a logo: larger, to see it whole"
       }
     }
+  },
+  "swipe": {
+    "action": {
+      "$type": "dimension",
+      "$value": {
+        "value": 4.75,
+        "unit": "rem"
+      },
+      "$description": "76 px · the width of an action behind an appointment: its longest label (WhatsApp) fits in one line"
+    }
   }
 }

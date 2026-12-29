@@ -2,6 +2,16 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [semver](https://semver.org/).
 
+## [2.14.0] · 2026-12-29
+
+No visual change: exact parity with 2.13.0; the token for the last component, the actions behind an appointment.
+
+### Added
+- **`swipe.action`** (76 px): the width of an action, written by hand until now.
+
+### Changed
+- `npm run parity` compares with `v2.13.0`.
+
 ## [2.13.0] · 2026-12-28
 
 No visual change: exact parity with 2.12.0; tokens for the fifth pair of the fourth batch of components (month calendar and file picker).
